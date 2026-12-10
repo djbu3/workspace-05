@@ -1,0 +1,5 @@
+# Locating an omission in the acquisition process
+
+The 328 recovered actions and 70 added placement–PR pairs were already known. Before inspecting the location of the discrepancies, specify one final diagnostic. Independently reconstruct the two collections in SQL on the five original Parquet tables, deduplicating by target placement, repository, PR, channel and event ID. For pooled-only actions distinguish a missing PR in the focal raw collection from missing activity on a PR that the focal collection already contained. Check both the thread inventory and the broader message inventory, whether the exact event appears in the focal raw messages, and whether the same event's actor, time or PR conflicts across donors. Check event dates against target-year windows. No new API queries or case-text judgments are required.
+
+The diagnostic describes where a record disappears between retained tables. Original per-query logs and platform totals would be needed to attribute it to an API behavior or to estimate total platform loss. This is a follow-up to already observed results on the same archive.

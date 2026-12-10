@@ -1,0 +1,7 @@
+repository_role,repository_status,strict_eligible,expanded_eligible,is_primary,size
+primary_interaction,high_confidence_provisional,False,True,True,456
+primary_interaction,quarantined_incomplete_search_v322_census,False,False,False,27
+primary_interaction,verified_rule_based,True,True,True,590
+secondary_interaction,high_confidence_provisional,False,True,False,522
+secondary_interaction,verified_rule_based,True,True,False,6
+unresolved,unresolved,False,False,False,409

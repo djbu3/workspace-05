@@ -1,0 +1,7 @@
+linkage,measure,A,B,rank_frame,mean_rank_abs_change,median_abs,max_abs,abs_at_least_10,rank_increased,rank_decreased,rank_unchanged,spearman,unordered_pairs,strict_reversal,ordered_both,tie_broken,new_tie,both_tied,top_cutoff_A,top_cutoff_B,top_A,top_B,intersection,departed,entered,accounts
+broad,physical actions across observed placements,3347,3675,B-positive known accounts,9.991228070175438,5.0,212.0,12,14,209,5,0.9004600348510771,25878,1070,23793,112,87,1886,36,45,20,21,17,3,4,228
+broad,physical actions across observed placements,3347,3538,A-positive known accounts,3.327354260089686,2.0,185.0,7,9,209,5,0.977109641019206,24753,311,22732,102,33,1886,36,40,20,20,18,2,2,223
+broad,physical actions across observed placements,3347,3675,all known accounts,5.80028129395218,2.5,809.0,12,14,1403,5,0.9849579237411704,1010331,1070,290055,6082,87,714107,36,45,20,21,17,3,4,1422
+strict,physical actions across observed placements,952,1236,B-positive known accounts,9.295454545454545,5.0,81.0,8,10,76,2,0.7304340913468089,3828,418,3469,22,8,329,15,18,21,20,16,5,4,88
+strict,physical actions across observed placements,952,1063,A-positive known accounts,1.4457831325301205,0.0,18.5,3,6,34,43,0.9889463933183632,3403,52,3055,12,7,329,15,15,21,22,21,0,1,83
+strict,physical actions across observed placements,952,1236,all known accounts,5.265822784810126,2.5,748.0,8,10,1410,2,0.9665363360820929,1010331,418,114191,6692,8,889440,15,18,21,20,16,5,4,1422
