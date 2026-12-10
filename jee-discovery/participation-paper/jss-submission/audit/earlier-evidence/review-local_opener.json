@@ -1,0 +1,53 @@
+{
+  "id": "census-bdc223289a4f3df9-review-local_opener",
+  "started": "2026-12-10T16:24:54.384587+00:00",
+  "result": {
+    "focal_action": 689,
+    "given": 229,
+    "on_own": 660,
+    "ambiguous": 0,
+    "received": 784,
+    "flagged_focal_reviewer": 0,
+    "endpoint_project_denom": 689,
+    "given_fraction": 0.33236574746008707,
+    "both": 211,
+    "giving_only": 18,
+    "receiving_only": 573,
+    "known_own_only": 460,
+    "upper_if_unknown_cross": 229,
+    "upper_fraction": 0.33236574746008707,
+    "focal_action_rows": 18041,
+    "given_rows": 3347,
+    "own_rows": 14694,
+    "unknown_rows": 0,
+    "organizations": 170,
+    "focal_logins": 670,
+    "given_logins": 223,
+    "focal_prs": 4057,
+    "given_prs": 1074,
+    "given_pr_placements": 1078,
+    "cluster_org": {
+      "groups": 170,
+      "ci": [
+        0.28891892938261404,
+        0.3819925808973435
+      ],
+      "leave_one_out": [
+        0.3152337858220211,
+        0.33636363636363636
+      ]
+    },
+    "cluster_login": {
+      "groups": 670,
+      "ci": [
+        0.2972543760587239,
+        0.3678832116788321
+      ],
+      "leave_one_out": [
+        0.3304221251819505,
+        0.3333333333333333
+      ]
+    }
+  },
+  "wall_seconds": 0.157
+}

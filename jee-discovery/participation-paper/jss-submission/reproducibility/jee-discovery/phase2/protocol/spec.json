@@ -1,0 +1,23 @@
+{
+  "seed": 20261212,
+  "bootstrap": 2000,
+  "permutations": 999,
+  "landmark": 28,
+  "end": 56,
+  "lookback_days": 28,
+  "min_balanced_n": 20,
+  "families": {
+    "concurrency": "\\b(?:race conditions?|data races?|deadlocks?|thread[- ]saf(?:e|ety)|mutex(?:es)?|atomic operations?|synchroniz(?:e|ation)|synchronis(?:e|ation))\\b",
+    "resource lifetime": "\\b(?:memory leaks?|resource leaks?|file descriptors?|close (?:the |this )?(?:file|stream|handle|connection)|free (?:the |this )?(?:memory|buffer)|use[- ]after[- ]free|resource cleanup|resource lifetime)\\b",
+    "absent values": "\\b(?:null (?:check|pointer|value)|nullab(?:le|ility)|none (?:value|check)|missing (?:value|key)|empty (?:input|list|array)|optional value|nil (?:check|pointer))s?\\b",
+    "error handling": "\\b(?:error handling|handle (?:this |the )?(?:error|exception)|catch (?:this |the |an? )?exception|raise (?:an? |the )?(?:exception|error)|propagat(?:e|ing) (?:the |an? )?error|error message|exception handling|fail(?:s|ing)? silently)\\b",
+    "boundaries": "\\b(?:off[- ]by[- ]one|out[- ]of[- ]bounds|index bounds?|boundary (?:case|condition)|integer overflow|underflow|range check|upper bound|lower bound)s?\\b",
+    "test design": "\\b(?:unit test|regression test|test coverage|test case|edge case|integration test|mock (?:object|dependency)|test fixture)s?\\b"
+  },
+  "marks": {
+    "rationale": "\\b(?:because|otherwise|in order to|so that|the reason|which (?:would|could|can) (?:cause|lead|break|fail)|to (?:avoid|prevent|ensure))\\b",
+    "risk": "\\b(?:risk|incorrect|unexpected|unsafe|breaks?|regression|fails?|failure|leaks?|crash(?:es)?|inconsistent|overflow|deadlock)s?\\b",
+    "alternative": "\\b(?:instead of|rather than|trade[- ]?off|alternative|on the other hand|but (?:would|might|could))\\b",
+    "action": "\\b(?:please (?:add|remove|change|use|replace|check|test|consider)|(?:could|can|should) (?:we |you )?(?:add|remove|change|use|replace|check|test)|consider (?:adding|using|replacing|changing|checking|testing))\\b"
+  }
+}

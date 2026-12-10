@@ -1,0 +1,13 @@
+focal,is_bot,open_relation,source_type,records,flagged,placements
+False,False,another account,pull_request_review,1564,1564,212
+False,False,another account,review_comment,10339,10339,253
+False,False,focal account,pull_request_review,6972,6972,652
+False,False,focal account,review_comment,39235,39235,734
+False,True,another account,pull_request_review,718,0,47
+False,True,another account,review_comment,1825,0,36
+False,True,focal account,pull_request_review,1899,0,118
+False,True,focal account,review_comment,7371,0,93
+True,False,another account,pull_request_review,940,0,145
+True,False,another account,review_comment,2407,0,189
+True,False,focal account,pull_request_review,64,0,32
+True,False,focal account,review_comment,14630,0,659

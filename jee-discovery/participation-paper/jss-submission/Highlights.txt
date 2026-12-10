@@ -1,0 +1,4 @@
+- All 328 recovered actions were on pull requests absent from the focal inventory.
+- Pooling added 70 placement–pull-request pairs and seven newly positive placements.
+- Pooling added eight placements at ten actions and three at ten distinct PRs.
+- Narrowing repository scope changed who qualified and which reviews counted.

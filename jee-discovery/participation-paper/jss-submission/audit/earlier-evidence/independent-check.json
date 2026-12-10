@@ -1,0 +1,80 @@
+{
+  "matched_primary_counts": {
+    "focal_action": 689,
+    "given": 229,
+    "received": 784,
+    "both": 211,
+    "known_own_only": 460,
+    "flagged_focal_reviewer": 0
+  },
+  "repeat": {
+    "positive_placements": 229,
+    "at_least_two_prs": 130,
+    "at_least_two_openers": 91,
+    "at_least_two_dates": 146,
+    "both_event_types": 105,
+    "formal_alone": 40,
+    "inline_alone": 84,
+    "max_one_placement_actions": 291
+  },
+  "raw_window": [
+    {
+      "source_type": "pull_request_review",
+      "project_event_rows": 22068,
+      "empty_text": 0,
+      "focal_placements": 231,
+      "cross_placements": 208
+    },
+    {
+      "source_type": "review_comment",
+      "project_event_rows": 121112,
+      "empty_text": 0,
+      "focal_placements": 775,
+      "cross_placements": 271
+    },
+    {
+      "source_type": null,
+      "project_event_rows": 143180,
+      "empty_text": 0,
+      "focal_placements": 786,
+      "cross_placements": 317
+    }
+  ],
+  "role_window": [
+    {
+      "source_type": "pull_request_review",
+      "project_event_rows": 12157,
+      "empty_text": 0,
+      "short_text_rows": 67,
+      "cross_rows": 940
+    },
+    {
+      "source_type": "review_comment",
+      "project_event_rows": 75807,
+      "empty_text": 0,
+      "short_text_rows": 260,
+      "cross_rows": 2407
+    }
+  ],
+  "source_anti_join": {
+    "raw_only": 55216,
+    "roles_only": 0
+  },
+  "raw_matched_standard": {
+    "project_event_rows": 89012,
+    "focal_placements": 697,
+    "cross_placements": 230,
+    "raw_only": 1048,
+    "role_only": 0
+  },
+  "roster_sets": {
+    "all_placements": 1482,
+    "all_logins": 1422,
+    "role_placements": 1009,
+    "confirmed_cross_placements": 229
+  },
+  "standard_window_boundary": {
+    "source_only": 1048,
+    "on_final_calendar_day": 1048
+  }
+}

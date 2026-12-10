@@ -1,0 +1,31 @@
+population,scope,frame_placements,broad_active,broad_accounts,broad_organizations,selected_active,broad_cross,selected_cross_broad,restricted_cross,broad_actions,selected_actions_broad,restricted_actions
+all roster,retained,1482,689,670,170,689,229,229,229,3347,3347,3347
+all roster,primary,1482,689,670,170,635,229,209,176,3347,2906,2087
+all roster,verified,1482,689,670,170,377,229,106,85,3347,1556,952
+2023,retained,373,176,176,93,176,62,62,62,808,808,808
+2023,primary,373,176,176,93,156,62,55,45,808,721,563
+2023,verified,373,176,176,93,95,62,27,21,808,330,213
+2024,retained,534,242,242,103,242,89,89,89,995,995,995
+2024,primary,534,242,242,103,221,89,80,69,995,769,608
+2024,verified,534,242,242,103,126,89,42,34,995,470,375
+2025,retained,575,271,271,115,271,78,78,78,1544,1544,1544
+2025,primary,575,271,271,115,258,78,74,62,1544,1416,916
+2025,verified,575,271,271,115,156,78,37,30,1544,756,364
+artifact identity evidence,retained,575,404,393,123,404,119,119,119,1841,1841,1841
+artifact identity evidence,primary,575,404,393,123,367,119,104,83,1841,1538,934
+artifact identity evidence,verified,575,404,393,123,363,119,104,83,1841,1538,934
+other identity evidence,retained,907,285,279,123,285,110,110,110,1506,1506,1506
+other identity evidence,primary,907,285,279,123,268,110,105,93,1506,1368,1153
+other identity evidence,verified,907,285,279,123,14,110,2,2,1506,18,18
+one earliest roster placement per account,retained,1422,658,658,170,658,214,214,214,3118,3118,3118
+one earliest roster placement per account,primary,1422,658,658,170,608,214,197,168,3118,2840,2051
+one earliest roster placement per account,verified,1422,658,658,170,363,214,101,82,3118,1534,941
+one earliest endpoint-active placement per account,retained,670,670,670,170,670,220,220,220,3282,3282,3282
+one earliest endpoint-active placement per account,primary,670,670,670,170,617,220,201,170,3282,2847,2055
+one earliest endpoint-active placement per account,verified,670,670,670,170,366,220,102,83,3282,1535,942
+exclude top 1% active login by own and cross endpoint volume,retained,1472,679,663,169,679,221,221,221,2746,2746,2746
+exclude top 1% active login by own and cross endpoint volume,primary,1472,679,663,169,625,221,201,170,2746,2305,1800
+exclude top 1% active login by own and cross endpoint volume,verified,1472,679,663,169,372,221,101,82,2746,1173,867
+exclude top 1% active organization by own and cross endpoint volume,retained,1452,659,645,168,659,207,207,207,3041,3041,3041
+exclude top 1% active organization by own and cross endpoint volume,primary,1452,659,645,168,605,207,187,154,3041,2600,1797
+exclude top 1% active organization by own and cross endpoint volume,verified,1452,659,645,168,351,207,86,65,3041,1282,678

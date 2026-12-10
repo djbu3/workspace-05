@@ -1,0 +1,5 @@
+shared,focal,mixed_flag,events,placement_records
+False,False,False,68381,68381
+False,True,False,17819,17819
+True,False,False,660,1320
+True,True,True,222,444

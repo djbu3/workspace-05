@@ -1,0 +1,241 @@
+scope,population,metric,roster_or_selected,broad_active,broad_cross,retained_active,retained_cross_all_repos,restricted_cross,original_cross_actions,restricted_cross_actions,broad_active_organizations,frame_organizations,estimate,lo,hi
+retained,all roster,broad_active_rate,1482,689,229,689,229,229,3347,3347,170,215,0.33236575,0.28804043,0.38135192
+retained,all roster,same_placements_all_repositories,1482,689,229,689,229,229,3347,3347,170,215,0.33236575,0.28804043,0.38135192
+retained,all roster,restricted_active_rate,1482,689,229,689,229,229,3347,3347,170,215,0.33236575,0.28804043,0.38135192
+retained,all roster,composition,1482,689,229,689,229,229,3347,3347,170,215,0,0,0
+retained,all roster,within,1482,689,229,689,229,229,3347,3347,170,215,0,0,0
+retained,all roster,total_difference,1482,689,229,689,229,229,3347,3347,170,215,0,0,0
+retained,all roster,restricted_fixed_frame_rate,1482,689,229,689,229,229,3347,3347,170,215,0.15452092,0.12716641,0.18689332
+retained,all roster,broad_fixed_frame_rate,1482,689,229,689,229,229,3347,3347,170,215,0.15452092,0.12716641,0.18689332
+primary,all roster,broad_active_rate,1482,689,229,635,209,176,3347,2087,170,215,0.33236575,0.28804043,0.38135192
+primary,all roster,same_placements_all_repositories,1482,689,229,635,209,176,3347,2087,170,215,0.32913386,0.28187321,0.38295596
+primary,all roster,restricted_active_rate,1482,689,229,635,209,176,3347,2087,170,215,0.27716535,0.22605959,0.33125531
+primary,all roster,composition,1482,689,229,635,209,176,3347,2087,170,215,-0.0032318892,-0.014257239,0.0063195026
+primary,all roster,within,1482,689,229,635,209,176,3347,2087,170,215,-0.051968504,-0.07025529,-0.034482759
+primary,all roster,total_difference,1482,689,229,635,209,176,3347,2087,170,215,-0.055200393,-0.076756025,-0.034492303
+primary,all roster,restricted_fixed_frame_rate,1482,689,229,635,209,176,3347,2087,170,215,0.11875843,0.092810272,0.14952283
+primary,all roster,broad_fixed_frame_rate,1482,689,229,635,209,176,3347,2087,170,215,0.15452092,0.12716641,0.18689332
+verified,all roster,broad_active_rate,1482,689,229,377,106,85,3347,952,170,215,0.33236575,0.28804043,0.38135192
+verified,all roster,same_placements_all_repositories,1482,689,229,377,106,85,3347,952,170,215,0.28116711,0.20063669,0.35864884
+verified,all roster,restricted_active_rate,1482,689,229,377,106,85,3347,952,170,215,0.22546419,0.14705271,0.31236781
+verified,all roster,composition,1482,689,229,377,106,85,3347,952,170,215,-0.051198639,-0.10392722,-0.0072195683
+verified,all roster,within,1482,689,229,377,106,85,3347,952,170,215,-0.055702918,-0.081162955,-0.03125
+verified,all roster,total_difference,1482,689,229,377,106,85,3347,952,170,215,-0.10690156,-0.16224119,-0.056272119
+verified,all roster,restricted_fixed_frame_rate,1482,689,229,377,106,85,3347,952,170,215,0.057354926,0.033449477,0.089502498
+verified,all roster,broad_fixed_frame_rate,1482,689,229,377,106,85,3347,952,170,215,0.15452092,0.12716641,0.18689332
+retained,2023,broad_active_rate,373,176,62,176,62,62,808,808,93,132,0.35227273,0.28742343,0.41111252
+retained,2023,same_placements_all_repositories,373,176,62,176,62,62,808,808,93,132,0.35227273,0.28742343,0.41111252
+retained,2023,restricted_active_rate,373,176,62,176,62,62,808,808,93,132,0.35227273,0.28742343,0.41111252
+retained,2023,composition,373,176,62,176,62,62,808,808,93,132,0,0,0
+retained,2023,within,373,176,62,176,62,62,808,808,93,132,0,0,0
+retained,2023,total_difference,373,176,62,176,62,62,808,808,93,132,0,0,0
+retained,2023,restricted_fixed_frame_rate,373,176,62,176,62,62,808,808,93,132,0.16621984,0.12744773,0.20843122
+retained,2023,broad_fixed_frame_rate,373,176,62,176,62,62,808,808,93,132,0.16621984,0.12744773,0.20843122
+primary,2023,broad_active_rate,373,176,62,156,55,45,808,563,93,132,0.35227273,0.28742343,0.41111252
+primary,2023,same_placements_all_repositories,373,176,62,156,55,45,808,563,93,132,0.3525641,0.27889366,0.41818479
+primary,2023,restricted_active_rate,373,176,62,156,55,45,808,563,93,132,0.28846154,0.21935042,0.35257353
+primary,2023,composition,373,176,62,156,55,45,808,563,93,132,0.00029137529,-0.026305948,0.025111417
+primary,2023,within,373,176,62,156,55,45,808,563,93,132,-0.064102564,-0.11034694,-0.024390244
+primary,2023,total_difference,373,176,62,156,55,45,808,563,93,132,-0.063811189,-0.11118421,-0.021226242
+primary,2023,restricted_fixed_frame_rate,373,176,62,156,55,45,808,563,93,132,0.12064343,0.086953825,0.1580486
+primary,2023,broad_fixed_frame_rate,373,176,62,156,55,45,808,563,93,132,0.16621984,0.12744773,0.20843122
+verified,2023,broad_active_rate,373,176,62,95,27,21,808,213,93,132,0.35227273,0.28742343,0.41111252
+verified,2023,same_placements_all_repositories,373,176,62,95,27,21,808,213,93,132,0.28421053,0.18478261,0.37114138
+verified,2023,restricted_active_rate,373,176,62,95,27,21,808,213,93,132,0.22105263,0.12790698,0.30927835
+verified,2023,composition,373,176,62,95,27,21,808,213,93,132,-0.068062201,-0.14179507,-0.0080775526
+verified,2023,within,373,176,62,95,27,21,808,213,93,132,-0.063157895,-0.12644488,-0.011111111
+verified,2023,total_difference,373,176,62,95,27,21,808,213,93,132,-0.1312201,-0.21706814,-0.055925503
+verified,2023,restricted_fixed_frame_rate,373,176,62,95,27,21,808,213,93,132,0.056300268,0.030810338,0.088235294
+verified,2023,broad_fixed_frame_rate,373,176,62,95,27,21,808,213,93,132,0.16621984,0.12744773,0.20843122
+retained,2024,broad_active_rate,534,242,89,242,89,89,995,995,103,158,0.3677686,0.28888211,0.45487435
+retained,2024,same_placements_all_repositories,534,242,89,242,89,89,995,995,103,158,0.3677686,0.28888211,0.45487435
+retained,2024,restricted_active_rate,534,242,89,242,89,89,995,995,103,158,0.3677686,0.28888211,0.45487435
+retained,2024,composition,534,242,89,242,89,89,995,995,103,158,0,0,0
+retained,2024,within,534,242,89,242,89,89,995,995,103,158,0,0,0
+retained,2024,total_difference,534,242,89,242,89,89,995,995,103,158,0,0,0
+retained,2024,restricted_fixed_frame_rate,534,242,89,242,89,89,995,995,103,158,0.16666667,0.12394608,0.21553779
+retained,2024,broad_fixed_frame_rate,534,242,89,242,89,89,995,995,103,158,0.16666667,0.12394608,0.21553779
+primary,2024,broad_active_rate,534,242,89,221,80,69,995,608,103,158,0.3677686,0.28888211,0.45487435
+primary,2024,same_placements_all_repositories,534,242,89,221,80,69,995,608,103,158,0.36199095,0.27487885,0.45674748
+primary,2024,restricted_active_rate,534,242,89,221,80,69,995,608,103,158,0.31221719,0.22395461,0.40800221
+primary,2024,composition,534,242,89,221,80,69,995,608,103,158,-0.0057776448,-0.030881252,0.015096356
+primary,2024,within,534,242,89,221,80,69,995,608,103,158,-0.049773756,-0.089687536,-0.017621145
+primary,2024,total_difference,534,242,89,221,80,69,995,608,103,158,-0.0555514,-0.10125088,-0.016544326
+primary,2024,restricted_fixed_frame_rate,534,242,89,221,80,69,995,608,103,158,0.12921348,0.088109232,0.17818379
+primary,2024,broad_fixed_frame_rate,534,242,89,221,80,69,995,608,103,158,0.16666667,0.12394608,0.21553779
+verified,2024,broad_active_rate,534,242,89,126,42,34,995,375,103,158,0.3677686,0.28888211,0.45487435
+verified,2024,same_placements_all_repositories,534,242,89,126,42,34,995,375,103,158,0.33333333,0.1999569,0.46323529
+verified,2024,restricted_active_rate,534,242,89,126,42,34,995,375,103,158,0.26984127,0.13913043,0.40699969
+verified,2024,composition,534,242,89,126,42,34,995,375,103,158,-0.034435262,-0.12095395,0.030690236
+verified,2024,within,534,242,89,126,42,34,995,375,103,158,-0.063492063,-0.11476986,-0.019412808
+verified,2024,total_difference,534,242,89,126,42,34,995,375,103,158,-0.097927325,-0.19412756,-0.015698393
+verified,2024,restricted_fixed_frame_rate,534,242,89,126,42,34,995,375,103,158,0.063670412,0.028678859,0.10902517
+verified,2024,broad_fixed_frame_rate,534,242,89,126,42,34,995,375,103,158,0.16666667,0.12394608,0.21553779
+retained,2025,broad_active_rate,575,271,78,271,78,78,1544,1544,115,162,0.28782288,0.23076923,0.34601466
+retained,2025,same_placements_all_repositories,575,271,78,271,78,78,1544,1544,115,162,0.28782288,0.23076923,0.34601466
+retained,2025,restricted_active_rate,575,271,78,271,78,78,1544,1544,115,162,0.28782288,0.23076923,0.34601466
+retained,2025,composition,575,271,78,271,78,78,1544,1544,115,162,0,0,0
+retained,2025,within,575,271,78,271,78,78,1544,1544,115,162,0,0,0
+retained,2025,total_difference,575,271,78,271,78,78,1544,1544,115,162,0,0,0
+retained,2025,restricted_fixed_frame_rate,575,271,78,271,78,78,1544,1544,115,162,0.13565217,0.10483764,0.16881142
+retained,2025,broad_fixed_frame_rate,575,271,78,271,78,78,1544,1544,115,162,0.13565217,0.10483764,0.16881142
+primary,2025,broad_active_rate,575,271,78,258,74,62,1544,916,115,162,0.28782288,0.23076923,0.34601466
+primary,2025,same_placements_all_repositories,575,271,78,258,74,62,1544,916,115,162,0.28682171,0.23105332,0.34440183
+primary,2025,restricted_active_rate,575,271,78,258,74,62,1544,916,115,162,0.24031008,0.18530564,0.3018199
+primary,2025,composition,575,271,78,258,74,62,1544,916,115,162,-0.0010011728,-0.014255542,0.010187744
+primary,2025,within,575,271,78,258,74,62,1544,916,115,162,-0.046511628,-0.071735951,-0.023715415
+primary,2025,total_difference,575,271,78,258,74,62,1544,916,115,162,-0.047512801,-0.075575363,-0.020649137
+primary,2025,restricted_fixed_frame_rate,575,271,78,258,74,62,1544,916,115,162,0.10782609,0.079076439,0.13879129
+primary,2025,broad_fixed_frame_rate,575,271,78,258,74,62,1544,916,115,162,0.13565217,0.10483764,0.16881142
+verified,2025,broad_active_rate,575,271,78,156,37,30,1544,364,115,162,0.28782288,0.23076923,0.34601466
+verified,2025,same_placements_all_repositories,575,271,78,156,37,30,1544,364,115,162,0.23717949,0.15853001,0.31708047
+verified,2025,restricted_active_rate,575,271,78,156,37,30,1544,364,115,162,0.19230769,0.11563389,0.27012308
+verified,2025,composition,575,271,78,156,37,30,1544,364,115,162,-0.050643391,-0.11016021,0.0031975249
+verified,2025,within,575,271,78,156,37,30,1544,364,115,162,-0.044871795,-0.08,-0.014917202
+verified,2025,total_difference,575,271,78,156,37,30,1544,364,115,162,-0.095515186,-0.1564258,-0.039394871
+verified,2025,restricted_fixed_frame_rate,575,271,78,156,37,30,1544,364,115,162,0.052173913,0.029157804,0.079289296
+verified,2025,broad_fixed_frame_rate,575,271,78,156,37,30,1544,364,115,162,0.13565217,0.10483764,0.16881142
+retained,artifact identity evidence,broad_active_rate,575,404,119,404,119,119,1841,1841,123,147,0.29455446,0.22606158,0.36080236
+retained,artifact identity evidence,same_placements_all_repositories,575,404,119,404,119,119,1841,1841,123,147,0.29455446,0.22606158,0.36080236
+retained,artifact identity evidence,restricted_active_rate,575,404,119,404,119,119,1841,1841,123,147,0.29455446,0.22606158,0.36080236
+retained,artifact identity evidence,composition,575,404,119,404,119,119,1841,1841,123,147,0,0,0
+retained,artifact identity evidence,within,575,404,119,404,119,119,1841,1841,123,147,0,0,0
+retained,artifact identity evidence,total_difference,575,404,119,404,119,119,1841,1841,123,147,0,0,0
+retained,artifact identity evidence,restricted_fixed_frame_rate,575,404,119,404,119,119,1841,1841,123,147,0.20695652,0.15272488,0.27009718
+retained,artifact identity evidence,broad_fixed_frame_rate,575,404,119,404,119,119,1841,1841,123,147,0.20695652,0.15272488,0.27009718
+primary,artifact identity evidence,broad_active_rate,575,404,119,367,104,83,1841,934,123,147,0.29455446,0.22606158,0.36080236
+primary,artifact identity evidence,same_placements_all_repositories,575,404,119,367,104,83,1841,934,123,147,0.28337875,0.20914665,0.35630284
+primary,artifact identity evidence,restricted_active_rate,575,404,119,367,104,83,1841,934,123,147,0.22615804,0.14949789,0.30665374
+primary,artifact identity evidence,composition,575,404,119,367,104,83,1841,934,123,147,-0.011175709,-0.03050651,0.0046493105
+primary,artifact identity evidence,within,575,404,119,367,104,83,1841,934,123,147,-0.057220708,-0.083762174,-0.032933563
+primary,artifact identity evidence,total_difference,575,404,119,367,104,83,1841,934,123,147,-0.068396417,-0.10367424,-0.038459126
+primary,artifact identity evidence,restricted_fixed_frame_rate,575,404,119,367,104,83,1841,934,123,147,0.14434783,0.089276802,0.21067051
+primary,artifact identity evidence,broad_fixed_frame_rate,575,404,119,367,104,83,1841,934,123,147,0.20695652,0.15272488,0.27009718
+verified,artifact identity evidence,broad_active_rate,575,404,119,363,104,83,1841,934,123,147,0.29455446,0.22606158,0.36080236
+verified,artifact identity evidence,same_placements_all_repositories,575,404,119,363,104,83,1841,934,123,147,0.28650138,0.21176375,0.36010652
+verified,artifact identity evidence,restricted_active_rate,575,404,119,363,104,83,1841,934,123,147,0.22865014,0.1509403,0.31043459
+verified,artifact identity evidence,composition,575,404,119,363,104,83,1841,934,123,147,-0.008053078,-0.027432328,0.0080952291
+verified,artifact identity evidence,within,575,404,119,363,104,83,1841,934,123,147,-0.05785124,-0.084643212,-0.033247696
+verified,artifact identity evidence,total_difference,575,404,119,363,104,83,1841,934,123,147,-0.065904318,-0.10112339,-0.035681784
+verified,artifact identity evidence,restricted_fixed_frame_rate,575,404,119,363,104,83,1841,934,123,147,0.14434783,0.089276802,0.21067051
+verified,artifact identity evidence,broad_fixed_frame_rate,575,404,119,363,104,83,1841,934,123,147,0.20695652,0.15272488,0.27009718
+retained,other identity evidence,broad_active_rate,907,285,110,285,110,110,1506,1506,123,192,0.38596491,0.33110311,0.44590651
+retained,other identity evidence,same_placements_all_repositories,907,285,110,285,110,110,1506,1506,123,192,0.38596491,0.33110311,0.44590651
+retained,other identity evidence,restricted_active_rate,907,285,110,285,110,110,1506,1506,123,192,0.38596491,0.33110311,0.44590651
+retained,other identity evidence,composition,907,285,110,285,110,110,1506,1506,123,192,0,0,0
+retained,other identity evidence,within,907,285,110,285,110,110,1506,1506,123,192,0,0,0
+retained,other identity evidence,total_difference,907,285,110,285,110,110,1506,1506,123,192,0,0,0
+retained,other identity evidence,restricted_fixed_frame_rate,907,285,110,285,110,110,1506,1506,123,192,0.12127894,0.098055405,0.14662585
+retained,other identity evidence,broad_fixed_frame_rate,907,285,110,285,110,110,1506,1506,123,192,0.12127894,0.098055405,0.14662585
+primary,other identity evidence,broad_active_rate,907,285,110,268,105,93,1506,1153,123,192,0.38596491,0.33110311,0.44590651
+primary,other identity evidence,same_placements_all_repositories,907,285,110,268,105,93,1506,1153,123,192,0.39179104,0.33802694,0.45136814
+primary,other identity evidence,restricted_active_rate,907,285,110,268,105,93,1506,1153,123,192,0.34701493,0.29473276,0.40001553
+primary,other identity evidence,composition,907,285,110,268,105,93,1506,1153,123,192,0.0058261325,-0.007912757,0.017707307
+primary,other identity evidence,within,907,285,110,268,105,93,1506,1153,123,192,-0.044776119,-0.073913466,-0.02006689
+primary,other identity evidence,total_difference,907,285,110,268,105,93,1506,1153,123,192,-0.038949987,-0.069467944,-0.011456229
+primary,other identity evidence,restricted_fixed_frame_rate,907,285,110,268,105,93,1506,1153,123,192,0.10253583,0.081382827,0.12588606
+primary,other identity evidence,broad_fixed_frame_rate,907,285,110,268,105,93,1506,1153,123,192,0.12127894,0.098055405,0.14662585
+verified,other identity evidence,broad_active_rate,907,285,110,14,2,2,1506,18,123,192,0.38596491,0.33110311,0.44590651
+verified,other identity evidence,same_placements_all_repositories,907,285,110,14,2,2,1506,18,123,192,0.14285714,0,0.38461538
+verified,other identity evidence,restricted_active_rate,907,285,110,14,2,2,1506,18,123,192,0.14285714,0,0.38461538
+verified,other identity evidence,composition,907,285,110,14,2,2,1506,18,123,192,-0.24310777,-0.41245754,-0.0042409338
+verified,other identity evidence,within,907,285,110,14,2,2,1506,18,123,192,0,0,0
+verified,other identity evidence,total_difference,907,285,110,14,2,2,1506,18,123,192,-0.24310777,-0.41245754,-0.0042409338
+verified,other identity evidence,restricted_fixed_frame_rate,907,285,110,14,2,2,1506,18,123,192,0.0022050717,0,0.0055251678
+verified,other identity evidence,broad_fixed_frame_rate,907,285,110,14,2,2,1506,18,123,192,0.12127894,0.098055405,0.14662585
+retained,one earliest roster placement per account,broad_active_rate,1422,658,214,658,214,214,3118,3118,170,215,0.32522796,0.28066519,0.37522336
+retained,one earliest roster placement per account,same_placements_all_repositories,1422,658,214,658,214,214,3118,3118,170,215,0.32522796,0.28066519,0.37522336
+retained,one earliest roster placement per account,restricted_active_rate,1422,658,214,658,214,214,3118,3118,170,215,0.32522796,0.28066519,0.37522336
+retained,one earliest roster placement per account,composition,1422,658,214,658,214,214,3118,3118,170,215,0,0,0
+retained,one earliest roster placement per account,within,1422,658,214,658,214,214,3118,3118,170,215,0,0,0
+retained,one earliest roster placement per account,total_difference,1422,658,214,658,214,214,3118,3118,170,215,0,0,0
+retained,one earliest roster placement per account,restricted_fixed_frame_rate,1422,658,214,658,214,214,3118,3118,170,215,0.15049226,0.12401384,0.18137125
+retained,one earliest roster placement per account,broad_fixed_frame_rate,1422,658,214,658,214,214,3118,3118,170,215,0.15049226,0.12401384,0.18137125
+primary,one earliest roster placement per account,broad_active_rate,1422,658,214,608,197,168,3118,2051,170,215,0.32522796,0.28066519,0.37522336
+primary,one earliest roster placement per account,same_placements_all_repositories,1422,658,214,608,197,168,3118,2051,170,215,0.32401316,0.27491932,0.37816884
+primary,one earliest roster placement per account,restricted_active_rate,1422,658,214,608,197,168,3118,2051,170,215,0.27631579,0.22511713,0.33032495
+primary,one earliest roster placement per account,composition,1422,658,214,608,197,168,3118,2051,170,215,-0.0012148056,-0.012119446,0.0077807489
+primary,one earliest roster placement per account,within,1422,658,214,608,197,168,3118,2051,170,215,-0.047697368,-0.065577054,-0.030708025
+primary,one earliest roster placement per account,total_difference,1422,658,214,608,197,168,3118,2051,170,215,-0.048912174,-0.069102731,-0.030165977
+primary,one earliest roster placement per account,restricted_fixed_frame_rate,1422,658,214,608,197,168,3118,2051,170,215,0.11814346,0.092989959,0.14822632
+primary,one earliest roster placement per account,broad_fixed_frame_rate,1422,658,214,608,197,168,3118,2051,170,215,0.15049226,0.12401384,0.18137125
+verified,one earliest roster placement per account,broad_active_rate,1422,658,214,363,101,82,3118,941,170,215,0.32522796,0.28066519,0.37522336
+verified,one earliest roster placement per account,same_placements_all_repositories,1422,658,214,363,101,82,3118,941,170,215,0.27823691,0.20120695,0.35600188
+verified,one earliest roster placement per account,restricted_active_rate,1422,658,214,363,101,82,3118,941,170,215,0.22589532,0.14952679,0.30963868
+verified,one earliest roster placement per account,composition,1422,658,214,363,101,82,3118,941,170,215,-0.046991049,-0.097828556,-0.0039476337
+verified,one earliest roster placement per account,within,1422,658,214,363,101,82,3118,941,170,215,-0.052341598,-0.076923077,-0.028643973
+verified,one earliest roster placement per account,total_difference,1422,658,214,363,101,82,3118,941,170,215,-0.099332647,-0.15173986,-0.049837247
+verified,one earliest roster placement per account,restricted_fixed_frame_rate,1422,658,214,363,101,82,3118,941,170,215,0.05766526,0.034569296,0.087947287
+verified,one earliest roster placement per account,broad_fixed_frame_rate,1422,658,214,363,101,82,3118,941,170,215,0.15049226,0.12401384,0.18137125
+retained,one earliest endpoint-active placement per account,broad_active_rate,670,670,220,670,220,220,3282,3282,170,170,0.32835821,0.28441685,0.37845808
+retained,one earliest endpoint-active placement per account,same_placements_all_repositories,670,670,220,670,220,220,3282,3282,170,170,0.32835821,0.28441685,0.37845808
+retained,one earliest endpoint-active placement per account,restricted_active_rate,670,670,220,670,220,220,3282,3282,170,170,0.32835821,0.28441685,0.37845808
+retained,one earliest endpoint-active placement per account,composition,670,670,220,670,220,220,3282,3282,170,170,0,0,0
+retained,one earliest endpoint-active placement per account,within,670,670,220,670,220,220,3282,3282,170,170,0,0,0
+retained,one earliest endpoint-active placement per account,total_difference,670,670,220,670,220,220,3282,3282,170,170,0,0,0
+retained,one earliest endpoint-active placement per account,restricted_fixed_frame_rate,670,670,220,670,220,220,3282,3282,170,170,0.32835821,0.28441685,0.37845808
+retained,one earliest endpoint-active placement per account,broad_fixed_frame_rate,670,670,220,670,220,220,3282,3282,170,170,0.32835821,0.28441685,0.37845808
+primary,one earliest endpoint-active placement per account,broad_active_rate,670,670,220,617,201,170,3282,2055,170,170,0.32835821,0.28441685,0.37845808
+primary,one earliest endpoint-active placement per account,same_placements_all_repositories,670,670,220,617,201,170,3282,2055,170,170,0.32576985,0.27787365,0.37866771
+primary,one earliest endpoint-active placement per account,restricted_active_rate,670,670,220,617,201,170,3282,2055,170,170,0.27552674,0.22543775,0.32871033
+primary,one earliest endpoint-active placement per account,composition,670,670,220,617,201,170,3282,2055,170,170,-0.0025883548,-0.013675157,0.0069402415
+primary,one earliest endpoint-active placement per account,within,670,670,220,617,201,170,3282,2055,170,170,-0.050243112,-0.067881568,-0.033108944
+primary,one earliest endpoint-active placement per account,total_difference,670,670,220,617,201,170,3282,2055,170,170,-0.052831467,-0.07288034,-0.033605146
+primary,one earliest endpoint-active placement per account,restricted_fixed_frame_rate,670,670,220,617,201,170,3282,2055,170,170,0.25373134,0.20660757,0.30492115
+primary,one earliest endpoint-active placement per account,broad_fixed_frame_rate,670,670,220,617,201,170,3282,2055,170,170,0.32835821,0.28441685,0.37845808
+verified,one earliest endpoint-active placement per account,broad_active_rate,670,670,220,366,102,83,3282,942,170,170,0.32835821,0.28441685,0.37845808
+verified,one earliest endpoint-active placement per account,same_placements_all_repositories,670,670,220,366,102,83,3282,942,170,170,0.27868852,0.19998489,0.35659461
+verified,one earliest endpoint-active placement per account,restricted_active_rate,670,670,220,366,102,83,3282,942,170,170,0.22677596,0.15037738,0.31003354
+verified,one earliest endpoint-active placement per account,composition,670,670,220,366,102,83,3282,942,170,170,-0.049669684,-0.10167913,-0.0047794028
+verified,one earliest endpoint-active placement per account,within,670,670,220,366,102,83,3282,942,170,170,-0.051912568,-0.076191202,-0.028422398
+verified,one earliest endpoint-active placement per account,total_difference,670,670,220,366,102,83,3282,942,170,170,-0.10158225,-0.1554449,-0.052098349
+verified,one earliest endpoint-active placement per account,restricted_fixed_frame_rate,670,670,220,366,102,83,3282,942,170,170,0.1238806,0.077936589,0.18045113
+verified,one earliest endpoint-active placement per account,broad_fixed_frame_rate,670,670,220,366,102,83,3282,942,170,170,0.32835821,0.28441685,0.37845808
+retained,exclude top 1% active login by own and cross endpoint volume,broad_active_rate,1472,679,221,679,221,221,2746,2746,169,215,0.32547865,0.28263125,0.37080462
+retained,exclude top 1% active login by own and cross endpoint volume,same_placements_all_repositories,1472,679,221,679,221,221,2746,2746,169,215,0.32547865,0.28263125,0.37080462
+retained,exclude top 1% active login by own and cross endpoint volume,restricted_active_rate,1472,679,221,679,221,221,2746,2746,169,215,0.32547865,0.28263125,0.37080462
+retained,exclude top 1% active login by own and cross endpoint volume,composition,1472,679,221,679,221,221,2746,2746,169,215,0,0,0
+retained,exclude top 1% active login by own and cross endpoint volume,within,1472,679,221,679,221,221,2746,2746,169,215,0,0,0
+retained,exclude top 1% active login by own and cross endpoint volume,total_difference,1472,679,221,679,221,221,2746,2746,169,215,0,0,0
+retained,exclude top 1% active login by own and cross endpoint volume,restricted_fixed_frame_rate,1472,679,221,679,221,221,2746,2746,169,215,0.15013587,0.12412573,0.18032954
+retained,exclude top 1% active login by own and cross endpoint volume,broad_fixed_frame_rate,1472,679,221,679,221,221,2746,2746,169,215,0.15013587,0.12412573,0.18032954
+primary,exclude top 1% active login by own and cross endpoint volume,broad_active_rate,1472,679,221,625,201,170,2746,1800,169,215,0.32547865,0.28263125,0.37080462
+primary,exclude top 1% active login by own and cross endpoint volume,same_placements_all_repositories,1472,679,221,625,201,170,2746,1800,169,215,0.3216,0.27536138,0.37037328
+primary,exclude top 1% active login by own and cross endpoint volume,restricted_active_rate,1472,679,221,625,201,170,2746,1800,169,215,0.272,0.22365053,0.32149085
+primary,exclude top 1% active login by own and cross endpoint volume,composition,1472,679,221,625,201,170,2746,1800,169,215,-0.0038786451,-0.015363279,0.0059770343
+primary,exclude top 1% active login by own and cross endpoint volume,within,1472,679,221,625,201,170,2746,1800,169,215,-0.0496,-0.068100358,-0.033138506
+primary,exclude top 1% active login by own and cross endpoint volume,total_difference,1472,679,221,625,201,170,2746,1800,169,215,-0.053478645,-0.075047932,-0.03462451
+primary,exclude top 1% active login by own and cross endpoint volume,restricted_fixed_frame_rate,1472,679,221,625,201,170,2746,1800,169,215,0.11548913,0.091293079,0.1445916
+primary,exclude top 1% active login by own and cross endpoint volume,broad_fixed_frame_rate,1472,679,221,625,201,170,2746,1800,169,215,0.15013587,0.12412573,0.18032954
+verified,exclude top 1% active login by own and cross endpoint volume,broad_active_rate,1472,679,221,372,101,82,2746,867,169,215,0.32547865,0.28263125,0.37080462
+verified,exclude top 1% active login by own and cross endpoint volume,same_placements_all_repositories,1472,679,221,372,101,82,2746,867,169,215,0.27150538,0.19589836,0.3439167
+verified,exclude top 1% active login by own and cross endpoint volume,restricted_active_rate,1472,679,221,372,101,82,2746,867,169,215,0.22043011,0.14496637,0.29751054
+verified,exclude top 1% active login by own and cross endpoint volume,composition,1472,679,221,372,101,82,2746,867,169,215,-0.053973269,-0.10759881,-0.013212232
+verified,exclude top 1% active login by own and cross endpoint volume,within,1472,679,221,372,101,82,2746,867,169,215,-0.051075269,-0.077607544,-0.028497409
+verified,exclude top 1% active login by own and cross endpoint volume,total_difference,1472,679,221,372,101,82,2746,867,169,215,-0.10504854,-0.16041389,-0.05753152
+verified,exclude top 1% active login by own and cross endpoint volume,restricted_fixed_frame_rate,1472,679,221,372,101,82,2746,867,169,215,0.055706522,0.033065728,0.084862621
+verified,exclude top 1% active login by own and cross endpoint volume,broad_fixed_frame_rate,1472,679,221,372,101,82,2746,867,169,215,0.15013587,0.12412573,0.18032954
+retained,exclude top 1% active organization by own and cross endpoint volume,broad_active_rate,1452,659,207,659,207,207,3041,3041,168,213,0.31411229,0.28023473,0.35121569
+retained,exclude top 1% active organization by own and cross endpoint volume,same_placements_all_repositories,1452,659,207,659,207,207,3041,3041,168,213,0.31411229,0.28023473,0.35121569
+retained,exclude top 1% active organization by own and cross endpoint volume,restricted_active_rate,1452,659,207,659,207,207,3041,3041,168,213,0.31411229,0.28023473,0.35121569
+retained,exclude top 1% active organization by own and cross endpoint volume,composition,1452,659,207,659,207,207,3041,3041,168,213,0,0,0
+retained,exclude top 1% active organization by own and cross endpoint volume,within,1452,659,207,659,207,207,3041,3041,168,213,0,0,0
+retained,exclude top 1% active organization by own and cross endpoint volume,total_difference,1452,659,207,659,207,207,3041,3041,168,213,0,0,0
+retained,exclude top 1% active organization by own and cross endpoint volume,restricted_fixed_frame_rate,1452,659,207,659,207,207,3041,3041,168,213,0.14256198,0.12194931,0.16359717
+retained,exclude top 1% active organization by own and cross endpoint volume,broad_fixed_frame_rate,1452,659,207,659,207,207,3041,3041,168,213,0.14256198,0.12194931,0.16359717
+primary,exclude top 1% active organization by own and cross endpoint volume,broad_active_rate,1452,659,207,605,187,154,3041,1797,168,213,0.31411229,0.28023473,0.35121569
+primary,exclude top 1% active organization by own and cross endpoint volume,same_placements_all_repositories,1452,659,207,605,187,154,3041,1797,168,213,0.30909091,0.2720439,0.34783666
+primary,exclude top 1% active organization by own and cross endpoint volume,restricted_active_rate,1452,659,207,605,187,154,3041,1797,168,213,0.25454545,0.21738415,0.29159974
+primary,exclude top 1% active organization by own and cross endpoint volume,composition,1452,659,207,605,187,154,3041,1797,168,213,-0.0050213823,-0.01643324,0.0045306849
+primary,exclude top 1% active organization by own and cross endpoint volume,within,1452,659,207,605,187,154,3041,1797,168,213,-0.054545455,-0.075044567,-0.036970354
+primary,exclude top 1% active organization by own and cross endpoint volume,total_difference,1452,659,207,605,187,154,3041,1797,168,213,-0.059566837,-0.08193312,-0.039816663
+primary,exclude top 1% active organization by own and cross endpoint volume,restricted_fixed_frame_rate,1452,659,207,605,187,154,3041,1797,168,213,0.10606061,0.08751683,0.12374828
+primary,exclude top 1% active organization by own and cross endpoint volume,broad_fixed_frame_rate,1452,659,207,605,187,154,3041,1797,168,213,0.14256198,0.12194931,0.16359717
+verified,exclude top 1% active organization by own and cross endpoint volume,broad_active_rate,1452,659,207,351,86,65,3041,678,168,213,0.31411229,0.28023473,0.35121569
+verified,exclude top 1% active organization by own and cross endpoint volume,same_placements_all_repositories,1452,659,207,351,86,65,3041,678,168,213,0.24501425,0.19230226,0.29879601
+verified,exclude top 1% active organization by own and cross endpoint volume,restricted_active_rate,1452,659,207,351,86,65,3041,678,168,213,0.18518519,0.13792827,0.23464562
+verified,exclude top 1% active organization by own and cross endpoint volume,composition,1452,659,207,351,86,65,3041,678,168,213,-0.069098046,-0.11036517,-0.031000634
+verified,exclude top 1% active organization by own and cross endpoint volume,within,1452,659,207,351,86,65,3041,678,168,213,-0.05982906,-0.087087087,-0.034881881
+verified,exclude top 1% active organization by own and cross endpoint volume,total_difference,1452,659,207,351,86,65,3041,678,168,213,-0.12892711,-0.17220001,-0.088924693
+verified,exclude top 1% active organization by own and cross endpoint volume,restricted_fixed_frame_rate,1452,659,207,351,86,65,3041,678,168,213,0.04476584,0.030815045,0.058748484
+verified,exclude top 1% active organization by own and cross endpoint volume,broad_fixed_frame_rate,1452,659,207,351,86,65,3041,678,168,213,0.14256198,0.12194931,0.16359717

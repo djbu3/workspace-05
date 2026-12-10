@@ -1,0 +1,333 @@
+claim_group,source,row_selector,field_or_calculation,observed,audited_at_precision
+Prior sensitivity or repeated channels,audit/earlier-evidence/independent-check.json,raw_matched_standard,cross_placements,230,230
+Prior sensitivity or repeated channels,audit/earlier-evidence/independent-check.json,raw_matched_standard,focal_placements,697,697
+Prior sensitivity or repeated channels,audit/earlier-evidence/independent-check.json,standard_window_boundary,source_only,1048,1048
+Prior sensitivity or repeated channels,audit/earlier-evidence/independent-check.json,standard_window_boundary,on_final_calendar_day,1048,1048
+Prior sensitivity or repeated channels,audit/earlier-evidence/independent-check.json,repeat,both_event_types,105,105
+Prior sensitivity or repeated channels,audit/earlier-evidence/independent-check.json,repeat,formal_alone,40,40
+Prior sensitivity or repeated channels,audit/earlier-evidence/independent-check.json,repeat,inline_alone,84,84
+Prior sensitivity or repeated channels,audit/earlier-evidence/review-local_opener.json,result,focal_action,689,689
+Prior sensitivity or repeated channels,audit/earlier-evidence/review-local_opener.json,result,given,229,229
+Prior sensitivity or repeated channels,audit/earlier-evidence/review-nonbot_opener.json,result,focal_action,689,689
+Prior sensitivity or repeated channels,audit/earlier-evidence/review-nonbot_opener.json,result,given,227,227
+Frame,audit/earlier-evidence/audit-capability.csv,"construct=roster, measure=placements",value,1482.0,1482
+Frame,audit/earlier-evidence/audit-capability.csv,"construct=roster, measure=known_accounts",value,1422.0,1422
+Frame,audit/earlier-evidence/audit-capability.csv,"construct=roster, measure=organizations",value,215.0,215
+Frame,audit/earlier-evidence/audit-capability.csv,"construct=retained_links, measure=placements",value,1070.0,1070
+Frame,audit/earlier-evidence/audit-capability.csv,"construct=retained_links, measure=rows",value,1573.0,1573
+Frame,audit/earlier-evidence/audit-capability.csv,"construct=raw, measure=rows",value,526888.0,526888
+Frame,audit/earlier-evidence/audit-capability.csv,"construct=in_window, measure=rows",value,267689.0,267689
+Frame,audit/earlier-evidence/audit-capability.csv,"construct=in_window, measure=placements",value,1009.0,1009
+Frame,audit/earlier-evidence/source-format-audit.csv,source=data/census/source_v320_interaction_threads.csv,rows_parquet,37324,37324
+Frame,audit/earlier-evidence/sample-flow.csv,scope=roster,any_captured_review_on_linked_pr,820,820
+Frame,audit/earlier-evidence/sample-flow.csv,scope=roster,focal_actor,689,689
+Frame,audit/earlier-evidence/sample-flow.csv,scope=roster,cross_author,229,229
+Frame,audit/earlier-evidence/sample-flow.csv,scope=year_2023,cohort,373,373
+Frame,audit/earlier-evidence/sample-flow.csv,scope=year_2024,cohort,534,534
+Frame,audit/earlier-evidence/sample-flow.csv,scope=year_2025,cohort,575,575
+Search records,audit/earlier-evidence/audit-search-process.csv,query_type=authored_pr,rows,1574,1574
+Search records,audit/earlier-evidence/audit-search-process.csv,query_type=authored_pr,succeeded,1574,1574
+Search records,audit/earlier-evidence/audit-search-process.csv,query_type=authored_issue,rows,1574,1574
+Search records,audit/earlier-evidence/audit-search-process.csv,query_type=authored_issue,succeeded,1574,1574
+Search records,audit/earlier-evidence/audit-search-process.csv,query_type=involved_pr,rows,1574,1574
+Search records,audit/earlier-evidence/audit-search-process.csv,query_type=involved_pr,succeeded,1574,1574
+Search records,audit/earlier-evidence/audit-search-process.csv,query_type=involved_issue,rows,1574,1574
+Search records,audit/earlier-evidence/audit-search-process.csv,query_type=involved_issue,succeeded,1574,1574
+Link rows,reproducibility/jee-discovery/participation-paper/tables/roles-link-status.csv,repository_status=verified_rule_based,sum(size),596,596
+Link rows,reproducibility/jee-discovery/participation-paper/tables/roles-link-status.csv,repository_status=high_confidence_provisional,sum(size),978,978
+Link rows,reproducibility/jee-discovery/participation-paper/tables/roles-link-status.csv,expanded_eligible=True,sum(size),1574,1574
+Role equivalence,reproducibility/jee-discovery/participation-paper/tables/roles-flag-by-channel.csv,all rows,sum(records),267689,267689
+Role equivalence,reproducibility/jee-discovery/participation-paper/tables/roles-flag-by-channel.csv,all rows,sum(flagged),58110,58110
+Role equivalence,reproducibility/jee-discovery/participation-paper/tables/roles-flag-by-channel.csv,all rows,sum(mismatches),0,0
+Role equivalence,reproducibility/jee-discovery/participation-paper/tables/roles-flag-by-channel.csv,all rows,sum(primary_mismatches),0,0
+Reviewer flag direction,reproducibility/jee-discovery/participation-paper/tables/roles-flag-and-direction.csv,open_relation=another account,sum(flagged),11903,11903
+Reviewer flag direction,reproducibility/jee-discovery/participation-paper/tables/roles-flag-and-direction.csv,open_relation=focal account,sum(flagged),46207,46207
+Changed roles,reproducibility/jee-discovery/participation-paper/tables/roles-same-event-roles.csv,all rows,sum(events),87082,87082
+Changed roles,reproducibility/jee-discovery/participation-paper/tables/roles-same-event-roles.csv,shared=True,sum(events),882,882
+Changed roles,reproducibility/jee-discovery/participation-paper/tables/roles-same-event-roles.csv,"shared=True, focal=True",sum(events),222,222
+Changed roles,reproducibility/jee-discovery/participation-paper/tables/roles-same-event-roles.csv,"mixed_flag=True, focal=True",sum(events),222,222
+Focal endpoints,reproducibility/jee-discovery/participation-paper/tables/roles-flag-and-direction.csv,"focal=True, source_type=pull_request_review",records,1004,1004
+Focal endpoints,reproducibility/jee-discovery/participation-paper/tables/roles-flag-and-direction.csv,"focal=True, source_type=pull_request_review",records on another account's PR,940,940
+Focal endpoints,reproducibility/jee-discovery/participation-paper/tables/roles-flag-and-direction.csv,"focal=True, source_type=pull_request_review",100 × other / records,93.62549800796812749003984064,93.63
+Focal endpoints,reproducibility/jee-discovery/participation-paper/tables/roles-flag-and-direction.csv,"focal=True, source_type=review_comment",records,17037,17037
+Focal endpoints,reproducibility/jee-discovery/participation-paper/tables/roles-flag-and-direction.csv,"focal=True, source_type=review_comment",records on another account's PR,2407,2407
+Focal endpoints,reproducibility/jee-discovery/participation-paper/tables/roles-flag-and-direction.csv,"focal=True, source_type=review_comment",100 × other / records,14.12807419146563362094265422,14.13
+Focal endpoints,reproducibility/jee-discovery/participation-paper/tables/roles-flag-and-direction.csv,"focal=True, open_relation=focal account",sum(records),14694,14694
+Focal endpoints,reproducibility/jee-discovery/participation-paper/tables/roles-flag-and-direction.csv,"focal=True, open_relation=another account",sum(records),3347,3347
+Focal endpoints,reproducibility/jee-discovery/participation-paper/tables/roles-flag-and-direction.csv,focal=True,sum(records),18041,18041
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=focal endpoint-active, measure=archived_flag",positive,0,0
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=focal endpoint-active, measure=archived_flag",placements,689,689
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=focal endpoint-active, measure=archived_flag",%share,0,0.00
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=roster, measure=archived_flag",positive,0,0
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=roster, measure=archived_flag",placements,1482,1482
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=roster, measure=archived_flag",%share,0,0.00
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=focal endpoint-active, measure=all_active",positive,689,689
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=focal endpoint-active, measure=all_active",placements,689,689
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=focal endpoint-active, measure=all_active",%share,100,100.00
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=roster, measure=all_active",positive,689,689
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=roster, measure=all_active",placements,1482,1482
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=roster, measure=all_active",%share,46.49122800,46.49
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=focal endpoint-active, measure=formal",positive,145,145
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=focal endpoint-active, measure=formal",placements,689,689
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=focal endpoint-active, measure=formal",%share,21.04499300,21.04
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=roster, measure=formal",positive,145,145
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=roster, measure=formal",placements,1482,1482
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=roster, measure=formal",%share,9.784075600,9.78
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=focal endpoint-active, measure=inline",positive,189,189
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=focal endpoint-active, measure=inline",placements,689,689
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=focal endpoint-active, measure=inline",%share,27.4310600,27.43
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=roster, measure=inline",positive,189,189
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=roster, measure=inline",placements,1482,1482
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=roster, measure=inline",%share,12.75303600,12.75
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=focal endpoint-active, measure=all_cross",positive,229,229
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=focal endpoint-active, measure=all_cross",placements,689,689
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=focal endpoint-active, measure=all_cross",%share,33.23657500,33.24
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=roster, measure=all_cross",positive,229,229
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=roster, measure=all_cross",placements,1482,1482
+Participation indicators,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"frame=roster, measure=all_cross",%share,15.45209200,15.45
+Own PRs only,reproducibility/jee-discovery/participation-paper/tables/roles-indicators.csv,"measure=own_only, frame=focal endpoint-active",positive,460,460
+Boundary counts,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=verified, population=all roster",broad_active,689,689
+Boundary counts,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=verified, population=all roster",broad_cross,229,229
+Boundary counts,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=verified, population=all roster",selected_active,377,377
+Boundary counts,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=verified, population=all roster",selected_cross_broad,106,106
+Boundary counts,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=verified, population=all roster",restricted_cross,85,85
+Boundary counts,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=verified, population=all roster",selected_actions_broad,1556,1556
+Boundary counts,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=verified, population=all roster",restricted_actions,952,952
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=broad_active_rate",%estimate,33.23657500,33.24
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=broad_active_rate",%lo,28.80404300,28.80
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=broad_active_rate",%hi,38.13519200,38.14
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=same_placements_all_repositories",%estimate,28.11671100,28.12
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=same_placements_all_repositories",%lo,20.06366900,20.06
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=same_placements_all_repositories",%hi,35.86488400,35.86
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=restricted_active_rate",%estimate,22.54641900,22.55
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=restricted_active_rate",%lo,14.70527100,14.71
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=restricted_active_rate",%hi,31.23678100,31.24
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=composition",%estimate,-5.119863900,-5.12
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=composition",%lo,-10.39272200,-10.39
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=composition",%hi,-0.7219568300,-0.72
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=within",%estimate,-5.570291800,-5.57
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=within",%lo,-8.116295500,-8.12
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=within",%hi,-3.12500,-3.13
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=total_difference",%estimate,-10.69015600,-10.69
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=total_difference",%lo,-16.22411900,-16.22
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=all roster, metric=total_difference",%hi,-5.627211900,-5.63
+Boundary counts,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=primary, population=all roster",broad_active,689,689
+Boundary counts,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=primary, population=all roster",broad_cross,229,229
+Boundary counts,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=primary, population=all roster",selected_active,635,635
+Boundary counts,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=primary, population=all roster",selected_cross_broad,209,209
+Boundary counts,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=primary, population=all roster",restricted_cross,176,176
+Boundary counts,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=primary, population=all roster",selected_actions_broad,2906,2906
+Boundary counts,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=primary, population=all roster",restricted_actions,2087,2087
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=broad_active_rate",%estimate,33.23657500,33.24
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=broad_active_rate",%lo,28.80404300,28.80
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=broad_active_rate",%hi,38.13519200,38.14
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=same_placements_all_repositories",%estimate,32.91338600,32.91
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=same_placements_all_repositories",%lo,28.18732100,28.19
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=same_placements_all_repositories",%hi,38.29559600,38.30
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=restricted_active_rate",%estimate,27.71653500,27.72
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=restricted_active_rate",%lo,22.60595900,22.61
+Scope figure,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=restricted_active_rate",%hi,33.12553100,33.13
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=composition",%estimate,-0.3231889200,-0.32
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=composition",%lo,-1.425723900,-1.43
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=composition",%hi,0.6319502600,0.63
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=within",%estimate,-5.196850400,-5.20
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=within",%lo,-7.02552900,-7.03
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=within",%hi,-3.448275900,-3.45
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=total_difference",%estimate,-5.520039300,-5.52
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=total_difference",%lo,-7.675602500,-7.68
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=primary, population=all roster, metric=total_difference",%hi,-3.449230300,-3.45
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=verified, population=all roster",broad_active minus selected_active,312,312
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=verified, population=all roster",broad_cross minus selected_cross_broad,123,123
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=verified, population=all roster",selected_cross_broad minus restricted_cross,21,21
+Boundary decomposition,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=verified, population=all roster",selected_actions_broad minus restricted_actions,604,604
+Identity evidence,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=verified, population=artifact identity evidence",broad_active,404,404
+Identity evidence,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=verified, population=artifact identity evidence",selected_active,363,363
+Identity evidence,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=verified, population=other identity evidence",broad_active,285,285
+Identity evidence,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-counts.csv,"scope=verified, population=other identity evidence",selected_active,14,14
+Boundary sensitivity,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=2023, metric=total_difference",%estimate,-13.1220100,-13.12
+Boundary sensitivity,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=2024, metric=total_difference",%estimate,-9.792732500,-9.79
+Boundary sensitivity,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=2025, metric=total_difference",%estimate,-9.551518600,-9.55
+Boundary sensitivity,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=one earliest endpoint-active placement per account, metric=total_difference",%estimate,-10.15822500,-10.16
+Boundary sensitivity,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=exclude top 1% active login by own and cross endpoint volume, metric=total_difference",%estimate,-10.50485400,-10.50
+Boundary sensitivity,reproducibility/jee-discovery/participation-paper/tables/roles-boundary-sensitivity.csv,"scope=verified, population=exclude top 1% active organization by own and cross endpoint volume, metric=total_difference",%estimate,-12.89271100,-12.89
+Site direction,audit/earlier-evidence/B-within-site-distribution.csv,min_strict_active=1,sites,117,117
+Site direction,audit/earlier-evidence/B-within-site-distribution.csv,min_strict_active=1,lower,52,52
+Site direction,audit/earlier-evidence/B-within-site-distribution.csv,min_strict_active=1,same,52,52
+Site direction,audit/earlier-evidence/B-within-site-distribution.csv,min_strict_active=1,higher,13,13
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=actions",A,3347,3347
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=actions",B,3675,3675
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=actions",net,328,328
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=actions",%net_fraction_B,8.9251700680272100,8.93
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=actions",%fraction_lo,1.73474353372572200,1.73
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=actions",%fraction_hi,15.51625977812789400,15.52
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=submitted_reviews",A,940,940
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=submitted_reviews",B,1015,1015
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=submitted_reviews",net,75,75
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=submitted_reviews",%net_fraction_B,7.38916256157635500,7.39
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=submitted_reviews",%fraction_lo,1.145887600937744100,1.15
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=submitted_reviews",%fraction_hi,12.66746330610608300,12.67
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=inline_comments",A,2407,2407
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=inline_comments",B,2660,2660
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=inline_comments",net,253,253
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=inline_comments",%net_fraction_B,9.51127819548872200,9.51
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=inline_comments",%fraction_lo,1.899327535038512400,1.90
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=inline_comments",%fraction_hi,17.10654890859108500,17.11
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=sessions_60m",A,1588,1588
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=sessions_60m",B,1694,1694
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=sessions_60m",net,106,106
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=sessions_60m",%net_fraction_B,6.25737898465171200,6.26
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=sessions_60m",%fraction_lo,0.974396680688693700,0.97
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=sessions_60m",%fraction_hi,10.28119646790113300,10.28
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=placement_PRs",A,1078,1078
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=placement_PRs",B,1148,1148
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=placement_PRs",net,70,70
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=placement_PRs",%net_fraction_B,6.09756097560975600,6.10
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=placement_PRs",%fraction_lo,0.364479969053785900,0.36
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=placement_PRs",%fraction_hi,10.64871273712736800,10.65
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=positive_placements",A,229,229
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=positive_placements",B,236,236
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=positive_placements",net,7,7
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=positive_placements",%net_fraction_B,2.966101694915254300,2.97
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=positive_placements",%fraction_lo,0.469428721863893700,0.47
+A/B unit contrasts,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=positive_placements",%fraction_hi,5.49853660667481900,5.50
+Recovered activity,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=actions",placements,1482,1482
+Recovered activity,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=actions",organizations,215,215
+Recovered activity,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=actions",increased,17,17
+Recovered activity,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=actions",decreased,0,0
+Binary change,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=positive_placements",%net_per_placement,0.472334682860998700,0.47
+Binary change,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=positive_placements",%per_placement_lo,0.0697608419409472500,0.07
+Binary change,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=positive_placements",%per_placement_hi,0.984684436120818200,0.98
+Roster prevalence,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=positive_placements",100 × A / placements,15.45209176788124156545209177,15.45
+Roster prevalence,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=positive_placements",100 × B / placements,15.92442645074224021592442645,15.92
+Session alternatives,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=sessions_30m",A,1658,1658
+Session alternatives,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=sessions_30m",B,1770,1770
+Session alternatives,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=sessions_240m",A,1486,1486
+Session alternatives,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=sessions_240m",B,1584,1584
+Session alternatives,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=placement_PR_days",A,1426,1426
+Session alternatives,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"linkage=broad, measure=placement_PR_days",B,1520,1520
+Paired ratios,reproducibility/jee-discovery/participation-paper/tables/collection-metric-contrasts.csv,"linkage=broad, measure_1=actions, measure_2=sessions_60m",%omitted_share_difference,2.66779108337549800,2.67
+Paired ratios,reproducibility/jee-discovery/participation-paper/tables/collection-metric-contrasts.csv,"linkage=broad, measure_1=actions, measure_2=sessions_60m",%lo,-0.1588086802457359300,-0.16
+Paired ratios,reproducibility/jee-discovery/participation-paper/tables/collection-metric-contrasts.csv,"linkage=broad, measure_1=actions, measure_2=sessions_60m",%hi,5.79523019161478700,5.80
+Paired ratios,reproducibility/jee-discovery/participation-paper/tables/collection-metric-contrasts.csv,"linkage=broad, measure_1=actions, measure_2=placement_PRs",%omitted_share_difference,2.827609092417454600,2.83
+Paired ratios,reproducibility/jee-discovery/participation-paper/tables/collection-metric-contrasts.csv,"linkage=broad, measure_1=actions, measure_2=placement_PRs",%lo,-0.3126405820056679300,-0.31
+Paired ratios,reproducibility/jee-discovery/participation-paper/tables/collection-metric-contrasts.csv,"linkage=broad, measure_1=actions, measure_2=placement_PRs",%hi,6.76431082618325100,6.76
+Paired ratios,reproducibility/jee-discovery/participation-paper/tables/collection-metric-contrasts.csv,"linkage=broad, measure_1=actions, measure_2=positive_placements",%omitted_share_difference,5.95906837311195600,5.96
+Paired ratios,reproducibility/jee-discovery/participation-paper/tables/collection-metric-contrasts.csv,"linkage=broad, measure_1=actions, measure_2=positive_placements",%lo,0.306347928073959200,0.31
+Paired ratios,reproducibility/jee-discovery/participation-paper/tables/collection-metric-contrasts.csv,"linkage=broad, measure_1=actions, measure_2=positive_placements",%hi,11.52008089464388700,11.52
+Omission location,reproducibility/jee-discovery/participation-paper/tables/omission-location.csv,"in_thread_inventory=False, in_raw_pr=False, in_raw_event=False",recovered_actions,328,328
+Omission location,reproducibility/jee-discovery/participation-paper/tables/omission-location.csv,"in_thread_inventory=False, in_raw_pr=False, in_raw_event=False",affected_placement_prs,70,70
+Omission location,reproducibility/jee-discovery/participation-paper/tables/omission-location.csv,"in_thread_inventory=False, in_raw_pr=False, in_raw_event=False",affected_placements,17,17
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=1",A,229,229
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=1",B,236,236
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=1",increased,7,7
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=1",decreased,0,0
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=2",A,176,176
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=2",B,181,181
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=2",increased,5,5
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=2",decreased,0,0
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=5",A,121,121
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=5",B,127,127
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=5",increased,6,6
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=5",decreased,0,0
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=10",A,73,73
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=10",B,81,81
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=10",increased,8,8
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=actions, threshold=10",decreased,0,0
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=1",A,229,229
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=1",B,236,236
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=1",increased,7,7
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=1",decreased,0,0
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=2",A,130,130
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=2",B,135,135
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=2",increased,5,5
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=2",decreased,0,0
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=5",A,60,60
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=5",B,65,65
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=5",increased,5,5
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=5",decreased,0,0
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=10",A,28,28
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=10",B,31,31
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=10",increased,3,3
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=placement_PRs, threshold=10",decreased,0,0
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=1",A,229,229
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=1",B,236,236
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=1",increased,7,7
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=1",decreased,0,0
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=2",A,157,157
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=2",B,162,162
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=2",increased,5,5
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=2",decreased,0,0
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=5",A,81,81
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=5",B,88,88
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=5",increased,7,7
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=5",decreased,0,0
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=10",A,45,45
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=10",B,47,47
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=10",increased,2,2
+Threshold figure,reproducibility/jee-discovery/participation-paper/tables/collection-thresholds.csv,"linkage=broad, measure=sessions_60m, threshold=10",decreased,0,0
+First and repeated participation,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=B active, A inactive, measure=actions",net,139,139
+First and repeated participation,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=B active, A inactive, measure=actions",increased,7,7
+First and repeated participation,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=A active, measure=actions",net,189,189
+First and repeated participation,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=A active, measure=actions",increased,10,10
+First and repeated participation,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=B active, A inactive, measure=placement_PRs",net,37,37
+First and repeated participation,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=B active, A inactive, measure=placement_PRs",increased,7,7
+First and repeated participation,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=A active, measure=placement_PRs",net,33,33
+First and repeated participation,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=A active, measure=placement_PRs",increased,10,10
+Action rankings,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=full roster",placements,1482,1482
+Action rankings,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=full roster",spearman,0.9815881733983849,0.982
+Action rankings,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=positive in B",placements,236,236
+Action rankings,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=positive in B",spearman,0.9033289836254481,0.903
+Action rankings,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=positive in A",placements,229,229
+Action rankings,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=positive in A",spearman,0.9781336783821021,0.978
+Rank reversals and ties,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=positive in B",strict_reversal,1094,1094
+Rank reversals and ties,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=positive in B",ordered_both,25372,25372
+Rank reversals and ties,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=positive in B",top_A,20,20
+Rank reversals and ties,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=positive in B",top_B,21,21
+Rank reversals and ties,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=positive in B",intersection,17,17
+Rank reversals and ties,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=positive in A",strict_reversal,310,310
+Rank reversals and ties,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=positive in A",ordered_both,23930,23930
+Rank reversals and ties,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=positive in A",top_A,20,20
+Rank reversals and ties,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=positive in A",top_B,20,20
+Rank reversals and ties,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=positive in A",intersection,18,18
+Rank reversals and ties,reproducibility/jee-discovery/participation-paper/tables/collection-ranks.csv,"linkage=broad, measure=actions, rank_frame=positive in B",100 × strict_reversal / ordered_both,4.311839823427400283777392401,4.31
+Per-login ranks,reproducibility/jee-discovery/participation-paper/tables/collection-account-ranks.csv,"linkage=broad, rank_frame=B-positive known accounts",accounts,228,228
+Per-login ranks,reproducibility/jee-discovery/participation-paper/tables/collection-account-ranks.csv,"linkage=broad, rank_frame=B-positive known accounts",spearman,0.9004600348510771,0.900
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=year 2023, measure=actions",net,85,85
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=year 2023, measure=actions",B,893,893
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=year 2023, measure=positive_placements",net,1,1
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=year 2023, measure=positive_placements",placements,373,373
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=year 2024, measure=actions",net,192,192
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=year 2024, measure=actions",B,1187,1187
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=year 2024, measure=positive_placements",net,4,4
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=year 2024, measure=positive_placements",placements,534,534
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=year 2025, measure=actions",net,51,51
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=year 2025, measure=actions",B,1595,1595
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=year 2025, measure=positive_placements",net,2,2
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=year 2025, measure=positive_placements",placements,575,575
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=one placement in organization-year, measure=actions",net,0,0
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=one placement in organization-year, measure=actions",B,404,404
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=one placement in organization-year, measure=positive_placements",net,0,0
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=one placement in organization-year, measure=positive_placements",placements,120,120
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=earliest per known account, measure=actions",net,326,326
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=earliest per known account, measure=actions",B,3444,3444
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=earliest per known account, measure=positive_placements",net,5,5
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=earliest per known account, measure=positive_placements",placements,1422,1422
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=exclude top five A-active organizations, measure=actions",net,49,49
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=exclude top five A-active organizations, measure=actions",B,2176,2176
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=exclude top five A-active organizations, measure=positive_placements",net,1,1
+Collection sensitivity,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=exclude top five A-active organizations, measure=positive_placements",placements,1338,1338
+High-volume accounts,reproducibility/jee-discovery/participation-paper/tables/collection-subgroups.csv,"linkage=broad, frame=exclude top 1 percent of A-active accounts, measure=actions",net,328,328
+Strict collection,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"measure=actions, linkage=strict",A,952,952
+Strict collection,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"measure=actions, linkage=strict",B,1236,1236
+Strict collection,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"measure=positive_placements, linkage=strict",A,85,85
+Strict collection,reproducibility/jee-discovery/participation-paper/tables/collection-metrics.csv,"measure=positive_placements, linkage=strict",B,92,92
+Concentration,reproducibility/jee-discovery/participation-paper/tables/collection-concentration.csv,"linkage=broad, unit=organization",units_recovered,5,5
+Concentration,reproducibility/jee-discovery/participation-paper/tables/collection-concentration.csv,"linkage=broad, unit=organization",largest_three_recovered,279,279
+Concentration,reproducibility/jee-discovery/participation-paper/tables/collection-concentration.csv,"linkage=broad, unit=organization",removed_by_A_volume,5,5
+Concentration,reproducibility/jee-discovery/participation-paper/tables/collection-concentration.csv,"linkage=broad, unit=account",removed_by_A_volume,3,3
+Engaged donor,reproducibility/jee-discovery/phase2/tables/B-collection-perspective.csv,"scope=broad, frame=roster, evidence=other_already_engaged",union_actions,3645,3645
+Engaged donor,reproducibility/jee-discovery/phase2/tables/B-collection-perspective.csv,"scope=broad, frame=roster, evidence=other_already_engaged",union_positive,235,235
+All seven previously channel-active,reproducibility/jee-discovery/phase3/tables/ab-comparison.csv,"frame=full_roster, metric=change_in_evidence_of_any_cross_author_action",numerator,7,7
+All seven previously channel-active,reproducibility/jee-discovery/phase3/tables/ab-comparison.csv,"frame=full_roster, metric=change_in_evidence_of_any_cross_author_action",denominator,1482,1482
+All seven previously channel-active,reproducibility/jee-discovery/phase3/tables/ab-comparison.csv,"frame=review_active, metric=change_in_evidence_of_any_cross_author_action",numerator,7,7
+All seven previously channel-active,reproducibility/jee-discovery/phase3/tables/ab-comparison.csv,"frame=review_active, metric=change_in_evidence_of_any_cross_author_action",denominator,689,689
