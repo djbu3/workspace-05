@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="678.337031pt" height="254.289258pt" viewBox="0 0 678.337031 254.289258" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:description>Action counts and site bootstrap intervals comparing the existing archive extracts.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib, Phase 3</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 254.289258 
+L 678.337031 254.289258 
+L 678.337031 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 240.217031 163.765938 
+L 671.137031 163.765938 
+L 671.137031 33.229938 
+L 240.217031 33.229938 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 246.079888 163.765938 
+L 246.079888 33.229938 
+" clip-path="url(#p5556d5fbee)" style="fill: none; stroke: #dfe6e9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #152e45" x="246.079888" y="180.123359" transform="rotate(-0 246.079888 180.123359)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 319.365603 163.765938 
+L 319.365603 33.229938 
+" clip-path="url(#p5556d5fbee)" style="fill: none; stroke: #dfe6e9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #152e45" x="319.365603" y="180.123359" transform="rotate(-0 319.365603 180.123359)">5%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 392.651317 163.765938 
+L 392.651317 33.229938 
+" clip-path="url(#p5556d5fbee)" style="fill: none; stroke: #dfe6e9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #152e45" x="392.651317" y="180.123359" transform="rotate(-0 392.651317 180.123359)">10%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 465.937031 163.765938 
+L 465.937031 33.229938 
+" clip-path="url(#p5556d5fbee)" style="fill: none; stroke: #dfe6e9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #152e45" x="465.937031" y="180.123359" transform="rotate(-0 465.937031 180.123359)">15%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 539.222746 163.765938 
+L 539.222746 33.229938 
+" clip-path="url(#p5556d5fbee)" style="fill: none; stroke: #dfe6e9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #152e45" x="539.222746" y="180.123359" transform="rotate(-0 539.222746 180.123359)">20%</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #152e45" x="455.677031" y="195.124219" transform="rotate(-0 455.677031 195.124219)">Share of pooled outgoing actions missing from the focal file</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11"/>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #152e45" x="232.217031" y="62.67411" transform="rotate(-0 232.217031 62.67411)">All placement records</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12"/>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #152e45" x="232.217031" y="104.782497" transform="rotate(-0 232.217031 104.782497)">Multiple placements in organization-year</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13"/>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #152e45" x="232.217031" y="146.890885" transform="rotate(-0 232.217031 146.890885)">One placement in organization-year</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <path d="M 270.619904 58.49497 
+L 475.286348 58.49497 
+" clip-path="url(#p5556d5fbee)" style="fill: none; stroke: #076b70; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 277.22922 100.603357 
+L 495.728464 100.603357 
+" clip-path="url(#p5556d5fbee)" style="fill: none; stroke: #076b70; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 246.079888 142.711744 
+L 246.079888 142.711744 
+" clip-path="url(#p5556d5fbee)" style="fill: none; stroke: #076b70; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m596bc75662" d="M 0 4.031129 
+C 1.069068 4.031129 2.094493 3.606384 2.850439 2.850439 
+C 3.606384 2.094493 4.031129 1.069068 4.031129 0 
+C 4.031129 -1.069068 3.606384 -2.094493 2.850439 -2.850439 
+C 2.094493 -3.606384 1.069068 -4.031129 0 -4.031129 
+C -1.069068 -4.031129 -2.094493 -3.606384 -2.850439 -2.850439 
+C -3.606384 -2.094493 -4.031129 -1.069068 -4.031129 0 
+C -4.031129 1.069068 -3.606384 2.094493 -2.850439 2.850439 
+C -2.094493 3.606384 -1.069068 4.031129 0 4.031129 
+z
+" style="stroke: #076b70"/>
+    </defs>
+    <g clip-path="url(#p5556d5fbee)">
+     <use xlink:href="#m596bc75662" x="376.897381" y="58.49497" style="fill: #076b70; stroke: #076b70"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #152e45" x="553.879888" y="61.352392" transform="rotate(-0 553.879888 61.352392)">328/3,675  (8.9%)</text>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#p5556d5fbee)">
+     <use xlink:href="#m596bc75662" x="393.054601" y="100.603357" style="fill: #076b70; stroke: #076b70"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #152e45" x="553.879888" y="103.460779" transform="rotate(-0 553.879888 103.460779)">328/3,271  (10.0%)</text>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#p5556d5fbee)">
+     <use xlink:href="#m596bc75662" x="246.079888" y="142.711744" style="fill: #076b70; stroke: #076b70"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #152e45" x="553.879888" y="145.569166" transform="rotate(-0 553.879888 145.569166)">0/404  (0.0%)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 13.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #152e45" x="240.217031" y="17.229938" transform="rotate(-0 240.217031 17.229938)">Which review actions did pooling recover?</text>
+   </g>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #152e45" transform="translate(14.497031 231.683203)">Intervals resample organizations. The singleton zero reflects a donor-dependent method.</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #152e45" transform="translate(14.497031 243.685938)">The pooled record is the denominator. Omission from both sources is unknown.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5556d5fbee">
+   <rect x="240.217031" y="33.229938" width="430.92" height="130.536"/>
+  </clipPath>
+ </defs>
+</svg>

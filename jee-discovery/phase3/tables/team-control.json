@@ -1,0 +1,13 @@
+{
+  "as_of": "2026-12-10T19:02:12.536775+00:00",
+  "calls": 1,
+  "response_bytes": 13385,
+  "timeline_rows": 8,
+  "complete": true,
+  "request_events": 1,
+  "team_with_id": 1,
+  "user_with_id": 0,
+  "other_or_unknown": 0,
+  "requester_present": 1,
+  "dated": 1
+}

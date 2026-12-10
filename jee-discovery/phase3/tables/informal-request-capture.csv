@@ -1,0 +1,4 @@
+group,numerator,denominator,estimate,lo,hi,clusters,denominator_clusters
+all,47,60,0.7833333333333333,0.6138613861386139,1.0,19,19
+later_review,23,29,0.7931034482758621,0.6170212765957447,1.0,12,12
+no_later_review,24,31,0.7741935483870968,0.58,1.0,12,12

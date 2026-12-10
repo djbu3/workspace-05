@@ -1,0 +1,6 @@
+sample,actions,placements,organizations,distinct_PRs,kish,human_ratings
+old_all,120,79,55,120,25.356897550447883,0
+old_outgoing,60,43,31,60,12.659075488053318,0
+new_all,497,126,69,331,457.1201249384234,0
+new_screen_negative,447,119,67,305,444.4713754622704,0
+new_screen_positive,50,27,22,39,50.0,0

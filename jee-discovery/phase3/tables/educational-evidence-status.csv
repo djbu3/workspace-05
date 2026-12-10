@@ -1,0 +1,9 @@
+source,measure,unit,positive,observed_denominator,estimate,lo,hi,status
+A,cross_author_review_documented,placement,229,1482,0.1545209176788124,0.12699099541307696,0.18736341659480396,existing archive
+B,cross_author_review_documented,placement,236,1482,0.1592442645074224,0.12913627198435615,0.1961828861779833,existing archive
+B minus A,gained_evidence,placement,7,1482,0.004723346828609987,0.0006756301449697676,0.010107035489133396,paired archive
+C,cross_author_review_documented,placement,,,,,,linked reference pending; 0 of 12 selected placements acquired
+D,formal_offer_documented,placement,,,,,,linked reference pending; 0 of 12 selected placements acquired
+D,14_day_response_after_formal_offer,first person-PR request,,,,,,linked reference pending; 0 of 12 selected placements acquired
+expert panel,supported_technical_judgment,review action,,,,,,0 of 497 selected actions rated
+educator trial,warranted_mentoring_decision,educator-case decision,,,,,,no educator responses

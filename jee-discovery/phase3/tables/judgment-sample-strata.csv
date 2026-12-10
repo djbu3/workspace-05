@@ -1,0 +1,6 @@
+stratum,population,selected,sampling_fraction,frame_organizations,selected_organizations
+positive,50,50,1.0,22,22
+pull_request_review_0-8,468,71,0.1517094017094017,63,29
+pull_request_review_9+,461,70,0.15184381778741865,56,25
+review_comment_0-8,970,129,0.13298969072164948,74,41
+review_comment_9+,1398,177,0.12660944206008584,85,47

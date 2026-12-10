@@ -1,0 +1,47 @@
+{
+  "started": "2026-12-10T18:30:11.365716+00:00",
+  "ended": "2026-12-10T18:30:55.263919+00:00",
+  "api_version": "2022-11-28",
+  "calls": 51,
+  "response_bytes": 2734600,
+  "quota_remaining": 9,
+  "quota_reset_epoch": "1796931011",
+  "stop": null,
+  "ledger": [
+    {
+      "endpoint": "commits",
+      "status": 200,
+      "calls": 3
+    },
+    {
+      "endpoint": "current",
+      "status": 200,
+      "calls": 3
+    },
+    {
+      "endpoint": "files",
+      "status": 200,
+      "calls": 3
+    },
+    {
+      "endpoint": "inline",
+      "status": 200,
+      "calls": 9
+    },
+    {
+      "endpoint": "pr_frame",
+      "status": 200,
+      "calls": 6
+    },
+    {
+      "endpoint": "reviews",
+      "status": 200,
+      "calls": 9
+    },
+    {
+      "endpoint": "timeline",
+      "status": 200,
+      "calls": 18
+    }
+  ]
+}

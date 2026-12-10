@@ -1,0 +1,10 @@
+frame,population,half_width,design_effect,evaluable,required_scorable,draw,positive_census
+lexical_negative,3297,0.06,1.0,0.8,247,309,50
+lexical_negative,3297,0.06,1.0,0.9,247,275,50
+lexical_negative,3297,0.06,1.0,1.0,247,247,50
+lexical_negative,3297,0.06,1.5,0.8,357,447,50
+lexical_negative,3297,0.06,1.5,0.9,357,397,50
+lexical_negative,3297,0.06,1.5,1.0,357,357,50
+lexical_negative,3297,0.06,2.0,0.8,460,575,50
+lexical_negative,3297,0.06,2.0,0.9,460,512,50
+lexical_negative,3297,0.06,2.0,1.0,460,460,50

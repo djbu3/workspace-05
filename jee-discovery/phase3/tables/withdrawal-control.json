@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-12-10T18:32:38.854078+00:00",
+  "calls": 3,
+  "bytes": 64434,
+  "timeline_rows": 21,
+  "requests": 2,
+  "removals": 2,
+  "removed_with_prior_same_target": 2,
+  "removed_target_absent_now": 2,
+  "explicit_removal_requester": 2,
+  "removal_actor": 2
+}

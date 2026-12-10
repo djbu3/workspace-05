@@ -1,0 +1,66 @@
+{
+  "as_of": "2026-12-10T18:43:21.933971+00:00",
+  "source": "https://docs.github.com/public/fpt/schema.docs.graphql",
+  "sha256": "2d1e72e608b866a977e522db4e6f3d2fe7950af9f4a5def843939757718a1277",
+  "bytes": 1598198,
+  "field_checks": {
+    "ReviewRequestedEvent": {
+      "id": true,
+      "createdAt": true,
+      "actor": true,
+      "requestedReviewer": true
+    },
+    "ReviewRequestRemovedEvent": {
+      "id": true,
+      "createdAt": true,
+      "actor": true,
+      "requestedReviewer": true
+    },
+    "PullRequest": {
+      "timelineItems": true,
+      "reviewThreads": true,
+      "reviews": true,
+      "headRefOid": true,
+      "baseRefOid": true,
+      "createdAt": true,
+      "closedAt": true,
+      "mergedAt": true,
+      "reviewRequests": true
+    },
+    "PullRequestReview": {
+      "id": true,
+      "state": true,
+      "submittedAt": true,
+      "author": true,
+      "commit": true
+    },
+    "PullRequestReviewThread": {
+      "id": true,
+      "comments": true,
+      "isResolved": true,
+      "isOutdated": true,
+      "path": true
+    },
+    "PullRequestReviewComment": {
+      "diffHunk": true,
+      "originalCommit": true,
+      "commit": true,
+      "originalLine": true,
+      "replyTo": true,
+      "pullRequestReview": true
+    },
+    "HeadRefForcePushedEvent": {
+      "beforeCommit": true,
+      "afterCommit": true,
+      "createdAt": true
+    }
+  },
+  "requested_reviewer_union": [
+    "Bot",
+    "EnterpriseTeam",
+    "Mannequin",
+    "Team",
+    "User"
+  ],
+  "published_union_declaration": "union RequestedReviewer @docsCategory(name: \"pulls\") = Bot | EnterpriseTeam | Mannequin | Team | User"
+}

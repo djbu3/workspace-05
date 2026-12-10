@@ -1,0 +1,24 @@
+check,passed
+no formal record and no action; true opportunity unknown,True
+dated request without observed response,True
+later reviewed while active,True
+observed review without earlier direct record,True
+team does not imply individual membership,True
+withdrawal competes even with later action,True
+"close, reopen and re-request",True
+short follow-up is censored,True
+tied action and request remains indeterminate,True
+missing endpoint is never evidence of no response,True
+missing identifiable reviewer,True
+dated dismissed review is still a submitted action,True
+pending review excluded,True
+inline draft creation does not backdate public response,True
+exclude own change,True
+deleted request target makes direct history uncertain,True
+reissue does not reset initial risk clock,True
+historical pagination tie and exclusive end,True
+frame with missing page cannot be complete,True
+raw individual REST event survives projection and enters risk set,True
+self-request is identifiable but excluded from external offers,True
+unresolved sender cannot establish an external offer,True
+only pre-index discussion enters prior involvement,True
