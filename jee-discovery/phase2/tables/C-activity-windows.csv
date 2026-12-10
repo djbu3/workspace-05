@@ -1,0 +1,16 @@
+action,period,placements,accounts,action_rows
+PR opened,weeks1_4,681,668,3088
+PR opened,weeks5_8,719,700,3394
+PR opened,week9_to_end,806,785,4159
+commit attributed,weeks1_4,776,759,23158
+commit attributed,weeks5_8,850,829,27775
+commit attributed,week9_to_end,918,894,32660
+incoming,weeks1_4,544,533,12648
+incoming,weeks5_8,614,597,16052
+incoming,week9_to_end,663,644,17496
+outgoing,weeks1_4,112,109,1113
+outgoing,weeks5_8,124,123,1176
+outgoing,week9_to_end,132,130,1058
+later own-PR discussion,weeks1_4,440,431,4953
+later own-PR discussion,weeks5_8,525,512,6683
+later own-PR discussion,week9_to_end,561,547,7832

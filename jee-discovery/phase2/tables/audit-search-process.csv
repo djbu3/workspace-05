@@ -1,0 +1,5 @@
+query_type,rows,succeeded,confirmed_zero,incomplete,api_ceiling
+authored_issue,1574,1574,506,0,0
+authored_pr,1574,1574,57,0,0
+involved_issue,1574,1574,432,0,0
+involved_pr,1574,1574,115,0,0

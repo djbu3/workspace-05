@@ -1,0 +1,13 @@
+family,relation,actions,placements,with_rationale
+concurrency,incoming,60,35,10
+concurrency,outgoing,3,2,1
+resource lifetime,incoming,20,18,7
+resource lifetime,outgoing,2,2,1
+absent values,incoming,127,71,17
+absent values,outgoing,10,6,2
+error handling,incoming,224,127,33
+error handling,outgoing,13,10,1
+boundaries,incoming,25,18,5
+boundaries,outgoing,1,1,0
+test design,incoming,420,164,59
+test design,outgoing,22,13,2

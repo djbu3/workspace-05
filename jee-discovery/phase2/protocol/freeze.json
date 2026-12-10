@@ -1,0 +1,8 @@
+{
+  "frozen_utc": "2026-12-10T17:23:22.646861+00:00",
+  "sha256": {
+    "EXPERIMENT-PROTOCOLS.md": "146e5a699554a5e35fe89be077c2c71060f8b5cdbc5ae991d811719b90407867",
+    "protocol/spec.json": "0cfb46db8660521f1e0874782bf7014b158ee605c5643b9fa926bb885ece6b0b"
+  },
+  "status": "exploratory, prior phase exposed"
+}

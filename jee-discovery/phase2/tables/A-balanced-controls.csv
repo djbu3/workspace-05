@@ -1,0 +1,12 @@
+rule,metric,actions,n,organizations,estimate,lo,hi,observed_minus_null
+registered,prior_hit,1,1,1,1.0,,,
+registered,future_hit,1,1,1,1.0,,,
+registered,difference,1,1,1,0.0,,,
+registered,unrelated_hit,1,1,1,0.0,,,
+registered,vs_unrelated,1,1,1,1.0,,,
+without_global_template_filter,prior_hit,1,1,1,1.0,,,
+without_global_template_filter,future_hit,1,1,1,1.0,,,
+without_global_template_filter,difference,1,1,1,0.0,,,
+without_global_template_filter,unrelated_hit,1,1,1,0.0,,,
+without_global_template_filter,vs_unrelated,1,1,1,1.0,,,
+registered,repo_year_permutation_expectation,1,1,1,0.5235235235235235,0.0,1.0,0.4764764764764765

@@ -1,0 +1,27 @@
+# Ranking after the empirical and novelty checks
+
+Choose **B, supported by E**, for further research. Its strongest claim is a demonstrated failure mode in how an evaluator observes the chance to practice reviewing engineering work. A workplace explanation of actual opportunity or learning remains to be tested. Direction C helps explain why the timing of participation should enter the design. A and D require more direct measures of performance.
+
+Scores use the prespecified 1–5 scale. A 1 means that an essential observation is missing or has no adequate validation; 3 denotes plausible but bounded support; 5 denotes strong support for the named criterion. The scores are research judgments based on these materials, not a quantitative forecast of editorial decisions. All criteria receive equal weight. A failure of identification overrides a total. The measurement-validity scores refer to each direction's stated empirical target.
+
+| Rank and direction | Educational importance | Novelty against nearest work | Theory contribution | Measurement validity | Evidence strength | Rival explanations | Beyond GSoC | Practice implications | Validation feasibility | JEE fit | Sum / 50 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1. B. Access to engineering evaluation and observability | 5 | 3 | 4 | 3 | 4 | 3 | 3 | 5 | 3 | 4 | 37 |
+| 2. E. What review indicators measure | 4 | 2 | 2 | 4 | 4 | 4 | 3 | 4 | 4 | 3 | 34 |
+| 3. C. Participation histories | 4 | 2 | 3 | 3 | 3 | 2 | 3 | 3 | 3 | 3 | 29 |
+| 4. D. Development of judgment | 5 | 2 | 4 | 2 | 2 | 1 | 3 | 4 | 3 | 2 | 28 |
+| 5. A. Transfer of engineering judgment | 5 | 3 | 5 | 1 | 1 | 1 | 3 | 4 | 1 | 2 | 26 |
+
+**B.** The educational problem exists in internships, capstones and design reviews wherever practitioners distribute opportunities to critique. This archive permits a strong internal check: a contributor can be present on someone else's engineering change while their personal collection omits that event. Selection of participants, exclusion of repositories for the same participants, and recovery of demonstrably missing records can be measured separately. The substantive opportunity question has established precedents and weak coverage here. The task-specific comparison also distinguishes actual change-level uptake: 17 of 30 addressed changes and three paired comparison changes were reviewed by the same person within the same 14 days. This promising signal has six organizations and incomplete ascertainment. The next study must include training sites that record requests independently of responses. [Capture evidence](tables/B-collection-perspective.csv) · [Closest JEE study](https://doi.org/10.1002/jee.70086)
+
+**E.** The actor–opener relation is reproducible across two implementations, and the divergence among three commonly available indicators is large. The new contribution is limited by absent blinded judgments, unclear frequency of this error in prior scholarship, and the small effective size of the 120-case action sample. As part of B, E tells an educator what their record can legitimately support. Alone it risks becoming a technical correction to one derived data field. [Trace indicators](tables/E-indicators.csv) · [Novelty audit](NOVELTY-AUDIT.md)
+
+**C.** There is enough longitudinal coverage to challenge a universal observed sequence. Among participants with both events, 37 provided a review first; 130 reviewed a second distinct change. Prior OSS trajectory studies already recognize heterogeneous careers. Missing entry experience, uneven observation, and unknown access and responsibility make a developmental-stage paper untenable with these data. [Order](tables/C-event-orders.csv) · [OSS socialization](https://doi.org/10.1007/s10606-005-9000-1)
+
+**D.** A concrete rubric could advance engineering assessment if reviewers' claims can be judged against the actual problem, constraint and available evidence. Only 89 placements support the registered within-person comparison and none of those paired endpoint texts triggered both a topic and a justification. Industry studies already examine changes in feedback quality. Technical context and independent expertise are more valuable here than an additional lexical model. [Pairs](tables/D-paired-text.csv) · [Longitudinal precedent](https://doi.org/10.1109/ICSE-SEIP55303.2022.9793920)
+
+**A.** Distinguishing transfer from prior engineering knowledge would make the largest potential theoretical contribution. The primary balanced technical contrast covers one placement; broad matched vocabulary does not distinguish past feedback from local alternatives with useful precision. Even an unmistakable repeated criterion would not establish acquisition. A prospective common transfer task and pretreatment performance are needed. [Time controls](tables/A-balanced-controls.csv) · [Open-vocabulary results](tables/A-open-vocabulary.csv)
+
+## Decision threshold
+
+The choice would change if independent site logs show that record omissions are negligible for the educational decisions educators actually make, or if review was generally outside the placement's learning goals. In either case the contribution should be narrowed to trace validity. If domain experts and an independent performance task instead demonstrate consistent, correct generalization after feedback beyond a baseline and comparison exposure, A would deserve reconsideration. No number of additional correlations in the present archive resolves either condition.

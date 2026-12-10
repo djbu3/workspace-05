@@ -1,0 +1,16 @@
+relation,indicator,actions,placements,accounts,canonical_prs,base_placements
+all,any,18041,689,670,4057,689
+all,archived_reviewer,0,0,0,0,689
+all,usable_prose,14091,673,655,3571,689
+all,technical_family,353,172,170,268,689
+all,family_and_rationale,55,42,42,50,689
+own,any,14694,660,643,2996,660
+own,archived_reviewer,0,0,0,0,660
+own,usable_prose,11561,650,633,2745,660
+own,technical_family,303,156,154,229,660
+own,family_and_rationale,49,39,39,44,660
+other,any,3347,229,223,1074,229
+other,archived_reviewer,0,0,0,0,229
+other,usable_prose,2530,216,211,836,229
+other,technical_family,50,27,27,39,229
+other,family_and_rationale,6,6,6,6,229

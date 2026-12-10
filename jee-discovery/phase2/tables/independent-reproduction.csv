@@ -1,0 +1,13 @@
+quantity,independent_sql,python_pipeline
+broad_active,689,689
+broad_out,229,229
+strict_active,377,377
+broad_out_given_strict_active,106,106
+strict_out,85,85
+received_actions,46196,46196
+outgoing_actions,3347,3347
+focal_review_actions_unknown_owner,0,0
+first_four_weeks,112,112
+first_eight_weeks,174,174
+stored_focal_reviewer_flag,0,0
+pooled_broad_outgoing,236,236

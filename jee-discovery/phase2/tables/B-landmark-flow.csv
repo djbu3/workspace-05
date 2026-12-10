@@ -1,0 +1,15 @@
+scope,stage,placements,organizations,later_outgoing
+all_links,risk_set,717,176,62
+all_links,other_placement_linked,236,78,25
+all_links,any_donor_pr,182,60,20
+all_links,plausibly_open_donor_pr,149,51,19
+all_links,undated_donor_pr,44,22,7
+all_links,at_least_one_undated_and_no_open,9,7,0
+all_links,prior_recorded_outgoing,30,25,8
+strict,risk_set,397,133,29
+strict,other_placement_linked,95,34,11
+strict,any_donor_pr,71,23,9
+strict,plausibly_open_donor_pr,64,22,8
+strict,undated_donor_pr,6,2,3
+strict,at_least_one_undated_and_no_open,2,1,0
+strict,prior_recorded_outgoing,22,21,4

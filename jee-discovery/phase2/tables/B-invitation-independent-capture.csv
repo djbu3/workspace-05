@@ -1,0 +1,10 @@
+frame,scope,candidates_before_time_rules,positive,placements,accounts,unique_account_prs,unique_account_pr_positive,n,organizations,estimate,lo,hi
+personal,all,69,23,21,21,47,23,47,19,0.48936170212765956,0.3783783783783784,0.5952694235588971
+personal,also_personal,69,23,21,21,47,23,47,19,0.48936170212765956,0.3783783783783784,0.5952694235588971
+personal,absent_from_personal,69,0,0,0,0,0,0,0,,,
+independent_donor,all,15,6,4,4,13,6,13,1,0.46153846153846156,,
+independent_donor,also_personal,15,0,0,0,0,0,0,0,,,
+independent_donor,absent_from_personal,15,6,4,4,13,6,13,1,0.46153846153846156,,
+either,all,84,29,23,23,60,29,60,19,0.48333333333333334,0.3877203153988868,0.5853868797308661
+either,also_personal,84,23,21,21,47,23,47,19,0.48936170212765956,0.3783783783783784,0.5952694235588971
+either,absent_from_personal,84,6,4,4,13,6,13,1,0.46153846153846156,,

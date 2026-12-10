@@ -1,0 +1,10 @@
+metric,value
+outgoing_placements,229.0
+positive_only_first_day_q25,9.0
+positive_only_median_first_day,28.0
+positive_only_first_day_q75,54.0
+recorded_preprogram_activity_placements,561.0
+recorded_preprogram_cross_review_placements,75.0
+during_positive_also_pre_cross,56.0
+second_distinct_outgoing_pr,130.0
+incoming_actor_also_outgoing_opener_any_order_placements,127.0

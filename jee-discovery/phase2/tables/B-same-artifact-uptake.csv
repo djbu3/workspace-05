@@ -1,0 +1,13 @@
+scope,frame,metric,positive,n,organizations,estimate,lo,hi
+all_links,open_signal,any_later_review,19.0,149,51,0.12751677852348994,0.06013668276651894,0.2
+all_links,open_signal,same_identified_repository,17.0,149,51,0.11409395973154363,0.046029135338345864,0.18558209037069526
+all_links,open_signal,same_identified_PR,1.0,149,51,0.006711409395973154,0.0,0.02222636815920396
+all_links,open_signal,same_PR_before_close,1.0,149,51,0.006711409395973154,0.0,0.02222636815920396
+all_links,open_signal,same_open_PR_minus_any,,149,51,-0.12080536912751678,-0.19205934793683138,-0.05297141861275711
+all_links,only_dated_closed_donor_PRs,any_later_review,1.0,24,21,0.041666666666666664,0.0,0.13636363636363635
+strict,open_signal,any_later_review,8.0,64,22,0.125,0.018510101010101008,0.25
+strict,open_signal,same_identified_repository,8.0,64,22,0.125,0.018510101010101008,0.25
+strict,open_signal,same_identified_PR,0.0,64,22,0.0,0.0,0.0
+strict,open_signal,same_PR_before_close,0.0,64,22,0.0,0.0,0.0
+strict,open_signal,same_open_PR_minus_any,,64,22,-0.125,-0.25,-0.018510101010101056
+strict,only_dated_closed_donor_PRs,any_later_review,1.0,5,5,0.2,0.0,0.6
