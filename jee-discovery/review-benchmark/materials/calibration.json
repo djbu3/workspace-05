@@ -1,0 +1,128 @@
+[
+  {
+    "case": "s01",
+    "target": "Last one too?",
+    "context": "The loop skips the final valid element. The collection is indexed from zero.",
+    "intended": "yes",
+    "point": "A short question can point to a concrete boundary."
+  },
+  {
+    "case": "s02",
+    "target": "Last one too?",
+    "context": "The coordinator is scheduling optional meetings for the release week.",
+    "intended": "no",
+    "point": "The same wording can concern coordination."
+  },
+  {
+    "case": "s03",
+    "target": "Only once?",
+    "context": "The order handler may receive duplicate delivery. The new code sends a confirmation on every delivery.",
+    "intended": "yes",
+    "point": "A criterion can be an implicit challenge to repeat behavior."
+  },
+  {
+    "case": "s04",
+    "target": "Only once?",
+    "context": "The coordinator asks how often the team will meet to discuss triage.",
+    "intended": "no",
+    "point": "A scheduling clarification has no artifact-specific assessment."
+  },
+  {
+    "case": "s05",
+    "target": "Millis?",
+    "context": "The function multiplies seconds by 1000, but its input contract specifies milliseconds.",
+    "intended": "yes",
+    "point": "A one-word unit appraisal can express a diagnosis."
+  },
+  {
+    "case": "s06",
+    "target": "Millis?",
+    "context": "Please tell the administrator which label you prefer for the next meeting room.",
+    "intended": "unknown",
+    "point": "The target could be a clarification. There is no secure technical referent."
+  },
+  {
+    "case": "s07",
+    "target": "Index 4?",
+    "context": "Four array elements are allocated and the loop visits indices zero through four inclusive.",
+    "intended": "yes",
+    "point": "Specific question pointing to an invalid index."
+  },
+  {
+    "case": "s08",
+    "target": "Thanks!",
+    "context": "The patch touches an extremely intricate numerical solver and its convergence proof.",
+    "intended": "no",
+    "point": "Technical context cannot turn social acknowledgment into evaluation."
+  },
+  {
+    "case": "s09",
+    "target": "The second call creates another row.",
+    "context": "Duplicate creation on the same request violates the fixture's stated one-row contract.",
+    "intended": "yes",
+    "point": "Attributable claim with a consequence."
+  },
+  {
+    "case": "s10",
+    "target": "Team sync at ten.",
+    "context": "A lock-free queue must remain linearizable across producers.",
+    "intended": "no",
+    "point": "Context-only technical terms should not determine the target label."
+  },
+  {
+    "case": "s11",
+    "target": "This division always rounds up.",
+    "context": "The shown signed-integer primitive truncates toward zero; for seven divided by three it returns two.",
+    "intended": "yes",
+    "point": "An identifiable technical evaluation can be incorrect."
+  },
+  {
+    "case": "s12",
+    "target": "",
+    "context": "Formal approval without accompanying text. No reasoning is stated.",
+    "intended": "unknown",
+    "point": "Disposition can be observed while the underlying evaluation is unassessable."
+  },
+  {
+    "case": "s13",
+    "target": "LGTM",
+    "context": "No criterion or identified implementation property accompanies the assent.",
+    "intended": "no",
+    "point": "Assent alone does not demonstrate a specific appraisal."
+  },
+  {
+    "case": "s14",
+    "target": "Use a monotonic clock here.",
+    "context": "The elapsed-duration timer currently reads wall time across a possible wall-clock adjustment.",
+    "intended": "yes",
+    "point": "A terse but concrete repair carries a quality criterion."
+  },
+  {
+    "case": "s15",
+    "target": "Looks good to me",
+    "context": "The preceding speaker explained a race condition in detail.",
+    "intended": "no",
+    "point": "Do not attribute the other speaker's diagnosis to the reviewer."
+  },
+  {
+    "case": "s16",
+    "target": "Index again?",
+    "context": "",
+    "intended": "unknown",
+    "point": "No reliable grounding for the deictic expression."
+  },
+  {
+    "case": "s17",
+    "target": "When the queue is empty, the next read blocks forever.",
+    "context": "The contract allows the caller to pass an empty queue.",
+    "intended": "yes",
+    "point": "Explicit conditional diagnosis."
+  },
+  {
+    "case": "s18",
+    "target": "Will do tomorrow.",
+    "context": "The technical discussion concerns preserving the resource lifetime.",
+    "intended": "no",
+    "point": "Coordination remains coordination."
+  }
+]

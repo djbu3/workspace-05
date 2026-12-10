@@ -1,0 +1,9 @@
+channel,feature,actions,channel_actions,placements,sites,baseline_detected,baseline_missed,baseline_missed_fraction,miss_org_boot_lo,miss_org_boot_hi,expanded_detected
+inline,complete_fence,414,2407,55,37,3,411,0.9927536231884058,0.9859476531319061,1.0,64
+inline,nonempty_replacement,391,2407,54,37,3,388,0.9923273657289002,0.9847894232722839,1.0,64
+inline,standalone_nonempty_replacement,229,2407,38,26,0,229,1.0,1.0,1.0,31
+inline,has_empty_replacement,23,2407,13,9,0,23,1.0,1.0,1.0,0
+summary,complete_fence,0,940,0,0,0,0,,,,0
+summary,nonempty_replacement,0,940,0,0,0,0,,,,0
+summary,standalone_nonempty_replacement,0,940,0,0,0,0,,,,0
+summary,has_empty_replacement,0,940,0,0,0,0,,,,0

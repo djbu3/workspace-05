@@ -1,0 +1,12 @@
+{
+  "base_commit": "005283d323b077f4e16d246d486b9efef7efbf9c",
+  "evaluation_actions": 497,
+  "separate_pilot_actions": 24,
+  "sha256": {
+    "pilot-key.csv": "9d01b8c461ede99466b71c177526a1f16378146e8d0dd316aaa010f1e7cb1928",
+    "pilot-predictions.csv": "c1fd8bf7c0302af914927a9e33a421c7b4c2bff6adf26333b1bf2ea4cafd7eb4",
+    "evaluation-key.csv": "0c8959209e379224c48aacf0cfd035236ce58a1cb243078ff9b7bbc59a287c9c",
+    "evaluation-predictions.csv": "d3a68aa95e1c1bc859a34fe4fceaedc79cdc0e09bde698e10716eb3489fe216d",
+    "original-phase3-annotation-key": "d9afafcecad4224bbf718adf9a0e3058404f8648afae7d358e66ee94b337d5c0"
+  }
+}

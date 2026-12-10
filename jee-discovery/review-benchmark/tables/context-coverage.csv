@@ -1,0 +1,188 @@
+group,feature,count,denominator
+all outgoing,m1,50,3347
+all outgoing,m2,269,3347
+all outgoing,code,1159,3347
+all outgoing,fence,544,3347
+all outgoing,blank,0,3347
+all outgoing,assent,133,3347
+all outgoing,pr_description,3346,3347
+all outgoing,prior_discussion,3003,3347
+all outgoing,prior_commit_message,3158,3347
+all outgoing,prior_quoted_code,2771,3347
+all outgoing,prior_context,3347,3347
+all outgoing,same_second_other,0,3347
+all outgoing,later_opener_discussion,2405,3347
+all outgoing,later_same_reviewer,2497,3347
+all outgoing,later_commit,2357,3347
+all outgoing,m1_0_m2_1,243,3347
+all outgoing,m1_1_m2_0,24,3347
+six-family negative,m1,0,3297
+six-family negative,m2,243,3297
+six-family negative,code,1142,3297
+six-family negative,fence,538,3297
+six-family negative,blank,0,3297
+six-family negative,assent,133,3297
+six-family negative,pr_description,3296,3297
+six-family negative,prior_discussion,2957,3297
+six-family negative,prior_commit_message,3112,3297
+six-family negative,prior_quoted_code,2723,3297
+six-family negative,prior_context,3297,3297
+six-family negative,same_second_other,0,3297
+six-family negative,later_opener_discussion,2365,3297
+six-family negative,later_same_reviewer,2456,3297
+six-family negative,later_commit,2319,3297
+six-family negative,m1_0_m2_1,243,3297
+six-family negative,m1_1_m2_0,0,3297
+six-family positive,m1,50,50
+six-family positive,m2,26,50
+six-family positive,code,17,50
+six-family positive,fence,6,50
+six-family positive,blank,0,50
+six-family positive,assent,0,50
+six-family positive,pr_description,50,50
+six-family positive,prior_discussion,46,50
+six-family positive,prior_commit_message,46,50
+six-family positive,prior_quoted_code,48,50
+six-family positive,prior_context,50,50
+six-family positive,same_second_other,0,50
+six-family positive,later_opener_discussion,40,50
+six-family positive,later_same_reviewer,41,50
+six-family positive,later_commit,38,50
+six-family positive,m1_0_m2_1,0,50
+six-family positive,m1_1_m2_0,24,50
+at most three cleaned words,m1,0,786
+at most three cleaned words,m2,42,786
+at most three cleaned words,code,314,786
+at most three cleaned words,fence,282,786
+at most three cleaned words,blank,0,786
+at most three cleaned words,assent,126,786
+at most three cleaned words,pr_description,786,786
+at most three cleaned words,prior_discussion,671,786
+at most three cleaned words,prior_commit_message,760,786
+at most three cleaned words,prior_quoted_code,648,786
+at most three cleaned words,prior_context,786,786
+at most three cleaned words,same_second_other,0,786
+at most three cleaned words,later_opener_discussion,439,786
+at most three cleaned words,later_same_reviewer,509,786
+at most three cleaned words,later_commit,487,786
+at most three cleaned words,m1_0_m2_1,42,786
+at most three cleaned words,m1_1_m2_0,0,786
+at most three source words,m1,0,509
+at most three source words,m2,3,509
+at most three source words,code,42,509
+at most three source words,fence,27,509
+at most three source words,blank,0,509
+at most three source words,assent,126,509
+at most three source words,pr_description,509,509
+at most three source words,prior_discussion,402,509
+at most three source words,prior_commit_message,497,509
+at most three source words,prior_quoted_code,386,509
+at most three source words,prior_context,509,509
+at most three source words,same_second_other,0,509
+at most three source words,later_opener_discussion,265,509
+at most three source words,later_same_reviewer,252,509
+at most three source words,later_commit,255,509
+at most three source words,m1_0_m2_1,3,509
+at most three source words,m1_1_m2_0,0,509
+code markup,m1,17,1159
+code markup,m2,167,1159
+code markup,code,1159,1159
+code markup,fence,544,1159
+code markup,blank,0,1159
+code markup,assent,0,1159
+code markup,pr_description,1159,1159
+code markup,prior_discussion,1081,1159
+code markup,prior_commit_message,1061,1159
+code markup,prior_quoted_code,1018,1159
+code markup,prior_context,1159,1159
+code markup,same_second_other,0,1159
+code markup,later_opener_discussion,932,1159
+code markup,later_same_reviewer,1031,1159
+code markup,later_commit,922,1159
+code markup,m1_0_m2_1,158,1159
+code markup,m1_1_m2_0,8,1159
+inline,m1,39,2407
+inline,m2,239,2407
+inline,code,1045,2407
+inline,fence,532,2407
+inline,blank,0,2407
+inline,assent,1,2407
+inline,pr_description,2407,2407
+inline,prior_discussion,2263,2407
+inline,prior_commit_message,2267,2407
+inline,prior_quoted_code,2069,2407
+inline,prior_context,2407,2407
+inline,same_second_other,0,2407
+inline,later_opener_discussion,1930,2407
+inline,later_same_reviewer,2167,2407
+inline,later_commit,1922,2407
+inline,m1_0_m2_1,219,2407
+inline,m1_1_m2_0,19,2407
+formal summary channel,m1,11,940
+formal summary channel,m2,30,940
+formal summary channel,code,114,940
+formal summary channel,fence,12,940
+formal summary channel,blank,0,940
+formal summary channel,assent,132,940
+formal summary channel,pr_description,939,940
+formal summary channel,prior_discussion,740,940
+formal summary channel,prior_commit_message,891,940
+formal summary channel,prior_quoted_code,702,940
+formal summary channel,prior_context,940,940
+formal summary channel,same_second_other,0,940
+formal summary channel,later_opener_discussion,475,940
+formal summary channel,later_same_reviewer,330,940
+formal summary channel,later_commit,435,940
+formal summary channel,m1_0_m2_1,24,940
+formal summary channel,m1_1_m2_0,5,940
+approval language only,m1,0,133
+approval language only,m2,0,133
+approval language only,code,0,133
+approval language only,fence,0,133
+approval language only,blank,0,133
+approval language only,assent,133,133
+approval language only,pr_description,133,133
+approval language only,prior_discussion,87,133
+approval language only,prior_commit_message,131,133
+approval language only,prior_quoted_code,87,133
+approval language only,prior_context,133,133
+approval language only,same_second_other,0,133
+approval language only,later_opener_discussion,42,133
+approval language only,later_same_reviewer,16,133
+approval language only,later_commit,30,133
+approval language only,m1_0_m2_1,0,133
+approval language only,m1_1_m2_0,0,133
+497 evaluation,m1,50,497
+497 evaluation,m2,61,497
+497 evaluation,code,162,497
+497 evaluation,fence,74,497
+497 evaluation,blank,0,497
+497 evaluation,assent,18,497
+497 evaluation,pr_description,497,497
+497 evaluation,prior_discussion,435,497
+497 evaluation,prior_commit_message,470,497
+497 evaluation,prior_quoted_code,421,497
+497 evaluation,prior_context,497,497
+497 evaluation,same_second_other,0,497
+497 evaluation,later_opener_discussion,356,497
+497 evaluation,later_same_reviewer,371,497
+497 evaluation,later_commit,344,497
+497 evaluation,m1_0_m2_1,35,497
+497 evaluation,m1_1_m2_0,24,497
+24 pilot,m1,0,24
+24 pilot,m2,2,24
+24 pilot,code,11,24
+24 pilot,fence,5,24
+24 pilot,blank,0,24
+24 pilot,assent,3,24
+24 pilot,pr_description,24,24
+24 pilot,prior_discussion,19,24
+24 pilot,prior_commit_message,23,24
+24 pilot,prior_quoted_code,16,24
+24 pilot,prior_context,24,24
+24 pilot,same_second_other,0,24
+24 pilot,later_opener_discussion,17,24
+24 pilot,later_same_reviewer,15,24
+24 pilot,later_commit,18,24
+24 pilot,m1_0_m2_1,2,24
+24 pilot,m1_1_m2_0,0,24

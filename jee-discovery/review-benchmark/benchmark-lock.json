@@ -1,0 +1,14 @@
+{
+  "frozen_utc": "2026-12-10T21:48:07.166754+00:00",
+  "phase3_commit": "005283d323b077f4e16d246d486b9efef7efbf9c",
+  "model_revision": "2a4f614a701367a02d51389039afc998faeda637",
+  "sha256": {
+    "DESIGN.md": "77fe30bc7cbd1df126ff8c3b24b0f7470250698338ef05264250e35f2619d053",
+    "materials/score-spec.md": "71b9b279f2ad588ce9348bcc761795f72246b80da1949b0ffd65235df53bd313",
+    "materials/calibration.json": "bc058c51d7c56e3752b7e970a747415a17afa76e61d3ea66841870ecea4532f4",
+    "scripts/rules.py": "876bdb797004a7e9d456b4d1882916ec242e7a78675aea1f43704e3aeae2ebe6",
+    "scripts/archive.py": "f7557b3ba975e43e22a36e11fea314e69074211313385a0fce385629c109e7b9",
+    "scripts/semantic.py": "f05c04779b4ac08327fc0912d0d28a7f12fd816b04392f8bf4f97b69df2daf71",
+    "scripts/fetch_model.py": "e8448d84ef13452f5424f20b80b5c3b2fd5c608fb924be6237012ff44ad333d5"
+  }
+}
