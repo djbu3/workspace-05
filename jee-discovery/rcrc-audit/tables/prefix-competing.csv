@@ -1,0 +1,13 @@
+horizon,request_multiplicity,n,repositories,focal_conversation,focal_commit_same_pr,requester_any_followup,any_attributed_action,focal_linked_response,acknowledgment,attempt_statement,revision_claim,linked_commit,requester_linked_followup,explicit_check_report,positive_check_report,explicit_unresolved,any_account_check_report,any_account_positive_check,any_account_check_with_result,any_account_unresolved,attempt_evidence,no_targeted_disposition_evidence,any_record_at_or_beyond_cutoff,ambiguous_reference_in_risk_window
+episode_witness,single_by_cutoff,921,334,383,250,488,40,39,5,1,1,0,1,0,0,0,1,0,0,0,1,914,921,0
+1d,single_by_cutoff,984,342,387,385,475,47,46,7,1,1,0,1,0,0,0,1,0,0,0,1,975,556,1
+3d,single_by_cutoff,912,332,410,435,493,41,41,5,1,1,0,0,0,0,0,1,0,0,0,1,905,375,0
+7d,single_by_cutoff,890,329,449,479,535,41,41,6,1,1,0,0,0,0,0,1,0,0,0,1,882,259,0
+14d,single_by_cutoff,875,326,473,497,547,42,42,6,1,1,0,0,0,0,0,1,0,0,0,1,867,185,1
+30d,single_by_cutoff,863,323,486,501,563,41,41,5,1,1,0,0,0,0,0,1,0,0,0,1,856,102,1
+episode_witness,multiple_by_cutoff,4457,350,2397,1960,3838,88,80,11,9,9,1,7,0,0,0,0,0,0,0,10,4437,4457,5
+1d,multiple_by_cutoff,4394,350,2118,2171,3699,75,67,8,8,8,1,7,0,0,0,0,0,0,0,9,4377,3001,4
+3d,multiple_by_cutoff,4466,350,2623,2762,3888,96,86,12,9,9,1,9,0,0,0,0,0,0,0,10,4445,2350,5
+7d,multiple_by_cutoff,4488,350,3034,3126,4015,112,101,13,9,9,1,10,0,0,0,0,0,0,0,10,4466,1657,5
+14d,multiple_by_cutoff,4503,350,3222,3261,4078,115,102,13,9,9,2,11,0,0,0,0,0,0,0,11,4480,1121,14
+30d,multiple_by_cutoff,4515,350,3339,3323,4117,118,104,14,9,9,2,12,0,0,0,0,0,0,0,11,4491,756,14

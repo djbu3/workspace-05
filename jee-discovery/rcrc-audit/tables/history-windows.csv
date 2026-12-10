@@ -1,0 +1,61 @@
+window,measure,anchors,global_assessable,positive,historical_public_count,saved_record_flag_disagreements,event_time_reconstruction
+bounded,uptake,6869,6731,2991,2991.0,0.0,stored boundary flags
+bounded,revision,6869,6731,2596,2596.0,0.0,stored boundary flags
+bounded,renewed_response,6869,6731,1578,1578.0,0.0,stored boundary flags
+bounded,human_verification,6869,6731,248,248.0,0.0,stored boundary flags
+bounded,approval,6869,6731,1473,1473.0,0.0,stored boundary flags
+bounded,evaluative_closure,6869,6731,980,980.0,0.0,stored boundary flags
+bounded,administrative_completion,6869,6731,258,258.0,0.0,stored boundary flags
+bounded,residual_work_transfer,6869,6731,399,399.0,0.0,stored boundary flags
+bounded,full_cycle,6869,6731,1560,1560.0,0.0,derived from stored boundary flags
+bounded,strict_verified_positive_closure,6869,6731,73,73.0,0.0,derived from stored boundary flags
+1,uptake,6869,6731,3072,,,event timestamps with full-window labels
+1,revision,6869,6731,2745,,,event timestamps with full-window labels
+1,renewed_response,6869,6731,1186,,,event timestamps with full-window labels
+1,human_verification,6869,6731,206,,,event timestamps with full-window labels
+1,approval,6869,6731,1119,,,event timestamps with full-window labels
+1,evaluative_closure,6869,6731,740,,,event timestamps with full-window labels
+1,administrative_completion,6869,6731,136,,,event timestamps with full-window labels
+1,residual_work_transfer,6869,6731,331,,,event timestamps with full-window labels
+1,full_cycle,6869,6731,1174,,,event timestamps with full-window labels
+1,strict_verified_positive_closure,6869,6731,49,,,event timestamps with full-window labels
+3,uptake,6869,6731,3581,,,event timestamps with full-window labels
+3,revision,6869,6731,3251,,,event timestamps with full-window labels
+3,renewed_response,6869,6731,1621,,,event timestamps with full-window labels
+3,human_verification,6869,6731,271,,,event timestamps with full-window labels
+3,approval,6869,6731,1498,,,event timestamps with full-window labels
+3,evaluative_closure,6869,6731,1001,,,event timestamps with full-window labels
+3,administrative_completion,6869,6731,228,,,event timestamps with full-window labels
+3,residual_work_transfer,6869,6731,403,,,event timestamps with full-window labels
+3,full_cycle,6869,6731,1605,,,event timestamps with full-window labels
+3,strict_verified_positive_closure,6869,6731,79,,,event timestamps with full-window labels
+7,uptake,6869,6731,3906,3906.0,0.0,event timestamps with full-window labels
+7,revision,6869,6731,3593,3593.0,0.0,event timestamps with full-window labels
+7,renewed_response,6869,6731,1996,1996.0,0.0,event timestamps with full-window labels
+7,human_verification,6869,6731,328,328.0,0.0,event timestamps with full-window labels
+7,approval,6869,6731,1798,1798.0,0.0,event timestamps with full-window labels
+7,evaluative_closure,6869,6731,1177,1177.0,0.0,event timestamps with full-window labels
+7,administrative_completion,6869,6731,318,318.0,0.0,event timestamps with full-window labels
+7,residual_work_transfer,6869,6731,482,482.0,0.0,event timestamps with full-window labels
+7,full_cycle,6869,6731,1971,1971.0,0.0,event timestamps with full-window labels
+7,strict_verified_positive_closure,6869,6731,97,97.0,0.0,event timestamps with full-window labels
+14,uptake,6869,6731,4024,4024.0,0.0,event timestamps with full-window labels
+14,revision,6869,6731,3741,3741.0,0.0,event timestamps with full-window labels
+14,renewed_response,6869,6731,2219,2219.0,0.0,event timestamps with full-window labels
+14,human_verification,6869,6731,385,385.0,0.0,event timestamps with full-window labels
+14,approval,6869,6731,1998,1998.0,0.0,event timestamps with full-window labels
+14,evaluative_closure,6869,6731,1319,1319.0,0.0,event timestamps with full-window labels
+14,administrative_completion,6869,6731,442,442.0,0.0,event timestamps with full-window labels
+14,residual_work_transfer,6869,6731,546,546.0,0.0,event timestamps with full-window labels
+14,full_cycle,6869,6731,2188,2188.0,0.0,event timestamps with full-window labels
+14,strict_verified_positive_closure,6869,6731,119,119.0,0.0,event timestamps with full-window labels
+30,uptake,6869,6731,4098,4098.0,0.0,event timestamps with full-window labels
+30,revision,6869,6731,3827,3827.0,0.0,event timestamps with full-window labels
+30,renewed_response,6869,6731,2328,2328.0,0.0,event timestamps with full-window labels
+30,human_verification,6869,6731,412,412.0,0.0,event timestamps with full-window labels
+30,approval,6869,6731,2123,2123.0,0.0,event timestamps with full-window labels
+30,evaluative_closure,6869,6731,1402,1402.0,0.0,event timestamps with full-window labels
+30,administrative_completion,6869,6731,513,513.0,0.0,event timestamps with full-window labels
+30,residual_work_transfer,6869,6731,596,596.0,0.0,event timestamps with full-window labels
+30,full_cycle,6869,6731,2294,2294.0,0.0,event timestamps with full-window labels
+30,strict_verified_positive_closure,6869,6731,144,144.0,0.0,event timestamps with full-window labels

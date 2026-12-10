@@ -1,0 +1,10 @@
+global_assessable,event,positive_records,exact_source,timestamp_matches,strictly_after,simultaneous,predates,anchor_message_reused,any_second_target_same_measure,any_second_target_any_measure,focal_author,requester_author,bot_event
+False,administrative_completion,1,1,1,1,0,0,0,1,1,0,1,0
+True,administrative_completion,513,513,513,513,0,0,0,392,396,56,161,26
+True,approval,2123,2123,2123,2101,22,0,22,1243,1305,159,1411,9
+True,evaluative_closure,1402,1402,1402,1400,2,0,2,869,941,168,926,8
+True,human_verification,412,412,412,387,25,0,25,132,155,185,142,2
+True,renewed_response,2328,2328,2328,2328,0,0,0,982,1113,94,1648,7
+True,residual_work_transfer,596,596,596,529,67,0,67,219,263,149,329,1
+True,revision,3827,3827,3827,3805,22,0,22,1521,1566,2921,610,6
+True,uptake,4098,4098,4098,4063,35,0,35,1415,1523,3522,394,2

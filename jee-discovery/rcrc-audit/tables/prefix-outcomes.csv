@@ -1,0 +1,7 @@
+horizon,n,repositories,focal_conversation,focal_commit_same_pr,requester_any_followup,any_attributed_action,focal_linked_response,acknowledgment,attempt_statement,revision_claim,linked_commit,requester_linked_followup,explicit_check_report,positive_check_report,explicit_unresolved,any_account_check_report,any_account_positive_check,any_account_check_with_result,any_account_unresolved,attempt_evidence,no_targeted_disposition_evidence,any_record_at_or_beyond_cutoff,ambiguous_reference_in_risk_window
+episode_witness,5378,461,2780,2210,4326,128,119,16,10,10,1,8,0,0,0,1,0,0,0,11,5351,5378,5
+1d,5378,461,2505,2556,4174,122,113,15,9,9,1,8,0,0,0,1,0,0,0,10,5352,3557,5
+3d,5378,461,3033,3197,4381,137,127,17,10,10,1,9,0,0,0,1,0,0,0,11,5350,2725,5
+7d,5378,461,3483,3605,4550,153,142,19,10,10,1,10,0,0,0,1,0,0,0,11,5348,1916,5
+14d,5378,461,3695,3758,4625,157,144,19,10,10,2,11,0,0,0,1,0,0,0,12,5347,1306,15
+30d,5378,461,3825,3824,4680,159,145,19,10,10,2,12,0,0,0,1,0,0,0,12,5347,858,15

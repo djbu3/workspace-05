@@ -1,0 +1,4 @@
+frame,anchor_rows,canonical_artifacts,unique_artifact_request_messages,projects,organizations,repos,episodes,multiple_request_artifacts,anchor_rows_on_multi,max_request_messages
+all local requests,6869,2623,6858,598,159,510,2920,1341,5586,24
+PR requests,6663,2447,6652,586,158,496,2738,1315,5530,24
+incoming on focal PR,5378,1974,5378,555,157,461,2202,1061,4465,23

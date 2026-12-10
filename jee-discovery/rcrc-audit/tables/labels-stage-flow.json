@@ -1,0 +1,16 @@
+{
+  "adjudicated": 4099,
+  "adjudicated_final_material_matches_audit": 2751,
+  "adjudicated_final_material_matches_neither": 562,
+  "adjudicated_final_material_matches_primary": 786,
+  "adjudicated_without_material_disagreement": 0,
+  "agreed_presences_but_competing_first_id": 457,
+  "anchors": 6869,
+  "any_event_presence_difference": 2834,
+  "disagreement_without_adjudication": 0,
+  "final_equals_selected_row_all_exported_fields": 6869,
+  "material_disagreement": 4099,
+  "packets_capped_at_90_message_limit": 104,
+  "primary_and_audit_complete_fields_equal": 44,
+  "reconstructed_request_packets": 6869
+}

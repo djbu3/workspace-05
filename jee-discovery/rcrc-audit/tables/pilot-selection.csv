@@ -1,0 +1,13 @@
+group,multiple_messages,adjudicated,eligible_action_anchors,one_per_PR,sampled
+detected_in_episode,False,False,181,181,4
+detected_in_episode,False,True,205,205,4
+detected_in_episode,True,False,724,191,4
+detected_in_episode,True,True,1184,279,4
+first_detected_after_episode,False,False,98,98,4
+first_detected_after_episode,False,True,88,88,4
+first_detected_after_episode,True,False,289,77,4
+first_detected_after_episode,True,True,514,98,4
+no_detected_30d,False,False,206,206,4
+no_detected_30d,False,True,135,135,4
+no_detected_30d,True,False,723,176,4
+no_detected_30d,True,True,1031,240,4

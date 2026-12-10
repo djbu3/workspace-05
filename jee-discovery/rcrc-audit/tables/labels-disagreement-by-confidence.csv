@@ -1,0 +1,5 @@
+minimum_overall_confidence,matched_anchors,material_disagreements,any_presence_difference
+0.80-<0.90,2746,1996,1568
+0.90-<0.95,2194,1246,697
+<0.80,638,493,425
+>=0.95,1291,364,144

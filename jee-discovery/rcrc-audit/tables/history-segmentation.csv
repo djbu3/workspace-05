@@ -1,0 +1,13 @@
+source,key_scope,gap_hours,segments,published_segments,reentry_projects,published_reentry_projects,matrix_cells_exact,matrix_cells,max_absolute_cell_difference
+broader raw,historical message ID,48,72363,72363,527,527,36,36,0
+broader raw,historical message ID,72,63887,63887,511,511,36,36,0
+broader raw,historical message ID,120,54904,54904,503,503,36,36,0
+broader raw,placement and message ID,48,72363,72363,527,527,2,36,15
+broader raw,placement and message ID,72,63887,63887,511,511,0,36,15
+broader raw,placement and message ID,120,54904,54904,503,503,0,36,14
+role-filtered,historical message ID,48,32888,72363,527,527,19,36,2
+role-filtered,historical message ID,72,28647,63887,511,511,15,36,2
+role-filtered,historical message ID,120,24376,54904,503,503,5,36,4
+role-filtered,placement and message ID,48,32888,72363,527,527,1,36,14
+role-filtered,placement and message ID,72,28647,63887,511,511,2,36,16
+role-filtered,placement and message ID,120,24376,54904,503,503,7,36,13

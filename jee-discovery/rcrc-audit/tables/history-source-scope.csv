@@ -1,0 +1,16 @@
+diagnostic,count,denominator,unit
+exact_hashed_request_and_source_link,6869,6869,anchor
+request_archived_date_matches_source,6869,6869,anchor
+request_archived_source_type_matches,6869,6869,anchor
+focal_id_agrees_roster,6869,6869,anchor
+bot_flagged_request,223,6869,anchor
+focal_authored_request,684,6869,anchor
+pr_request,6663,6869,anchor
+pr_on_focal_opened_work,5835,6869,anchor
+request_incoming_nonbot_on_focal_pr,5378,6869,anchor
+unique_mapped_coded_message_episode_links,22263,22263,code-evidence message–episode
+independent_exact_end_stamps_available,0,6869,anchor
+indexed_requests_with_witnessed_end_lower,6869,6869,anchor
+lower_strictly_after_request,6186,6869,anchor
+retrospective_exclusive_upper_from_flags,2739,6869,anchor
+retrospective_lower_after_witnessed_lower,20,6869,anchor

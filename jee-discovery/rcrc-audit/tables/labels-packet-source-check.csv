@@ -1,0 +1,17 @@
+source,event,archived_positives,exact_message_and_time,missing_local_id,different_message_or_time
+verified role window,administrative_completion,514,491,21.0,2.0
+verified role window,approval,2123,2051,58.0,14.0
+verified role window,evaluative_closure,1402,1355,41.0,6.0
+verified role window,human_verification,412,394,12.0,6.0
+verified role window,renewed_response,2328,2255,58.0,15.0
+verified role window,residual_work_transfer,596,568,23.0,5.0
+verified role window,revision,3827,3755,48.0,24.0
+verified role window,uptake,4098,4038,35.0,25.0
+broad raw archive,administrative_completion,514,514,,
+broad raw archive,approval,2123,2123,,
+broad raw archive,evaluative_closure,1402,1402,,
+broad raw archive,human_verification,412,412,,
+broad raw archive,renewed_response,2328,2328,,
+broad raw archive,residual_work_transfer,596,596,,
+broad raw archive,revision,3827,3827,,
+broad raw archive,uptake,4098,4098,,

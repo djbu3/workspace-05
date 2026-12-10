@@ -1,0 +1,14 @@
+{
+  "eligible_anchors": 5378,
+  "eligible_physical_PRs": 1974,
+  "selected_requests": 48,
+  "PRs": 48,
+  "projects": 45,
+  "organizations": 35,
+  "unassessable_original": 4,
+  "multi_request_PRs": 24,
+  "adjudicated_original": 24,
+  "gains_later_record_day7_to_day30": 13,
+  "independently_rated": 0,
+  "seed": "rcrc-human-feasibility-48-v1"
+}

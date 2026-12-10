@@ -1,0 +1,6 @@
+days,requests,inside_original_calendar,past_original_calendar,role_at_least_one_later,raw_at_least_one_later,raw_more_later,role_transcript_over_90_if_cut_here,raw_transcript_over_90_if_cut_here,historical_30d_cap_affected
+1,6869,6814,55,6235,6236,22,0,0,
+3,6869,6711,158,6494,6501,53,0,0,
+7,6869,6377,492,6607,6618,114,10,10,
+14,6869,5910,959,6651,6667,243,28,30,
+30,6869,4811,2058,6671,6692,413,95,104,104.0
